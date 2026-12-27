@@ -6,12 +6,20 @@
       <a class="footer-logo" href="index.php">
         <img src="assets/images/logo-meishuo.png" alt="<?= e($SITE['brand']) ?>">
       </a>
-      <p class="footer-label">Head office:</p>
-      <address class="footer-address"><?= e($SITE['legal_name']) ?>, <?= e($SITE['contact']['address']) ?></address>
-      <p class="footer-label">Phone in China:</p>
+      <p class="footer-label">Phone / Fax:</p>
       <a class="footer-val" href="tel:<?= e($SITE['contact']['phone_hr']) ?>"><?= e($SITE['contact']['phone']) ?></a>
+      <?php if (!empty($SITE['contact']['mobile'])): ?>
+        <p class="footer-label">Mobile:</p>
+        <a class="footer-val" href="tel:<?= e($SITE['contact']['mobile_hr'] ?? $SITE['contact']['mobile']) ?>"><?= e($SITE['contact']['mobile']) ?></a>
+      <?php endif; ?>
+      <?php if (!empty($SITE['contact']['whatsapp'])): ?>
+        <p class="footer-label">WhatsApp:</p>
+        <a class="footer-val" href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8615036874739') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a>
+      <?php endif; ?>
       <p class="footer-label">Email:</p>
       <a class="footer-val" href="mailto:<?= e($SITE['contact']['email']) ?>"><?= e($SITE['contact']['email']) ?></a>
+      <p class="footer-label">Address:</p>
+      <address class="footer-address"><?= e($SITE['contact']['address']) ?></address>
       <button type="button" class="mhd__cta footer-cta" data-open-modal="quote">CONTACT US</button>
     </div>
 

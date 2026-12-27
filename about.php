@@ -54,12 +54,20 @@ require __DIR__ . '/includes/header.php';
       <h2 class="section-title">Contact us</h2>
       <p class="body-text">Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p>
       <dl class="contact-dl">
-        <dt>Head office</dt>
-        <dd><?= e($SITE['contact']['address']) ?></dd>
-        <dt>Phone (China)</dt>
+        <dt>Phone / Fax</dt>
         <dd><a href="tel:<?= e($SITE['contact']['phone_hr']) ?>"><?= e($SITE['contact']['phone']) ?></a></dd>
+        <?php if (!empty($SITE['contact']['mobile'])): ?>
+          <dt>Mobile</dt>
+          <dd><a href="tel:<?= e($SITE['contact']['mobile_hr'] ?? $SITE['contact']['mobile']) ?>"><?= e($SITE['contact']['mobile']) ?></a></dd>
+        <?php endif; ?>
+        <?php if (!empty($SITE['contact']['whatsapp'])): ?>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8615036874739') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a></dd>
+        <?php endif; ?>
         <dt>Email</dt>
         <dd><a href="mailto:<?= e($SITE['contact']['email']) ?>"><?= e($SITE['contact']['email']) ?></a></dd>
+        <dt>Address</dt>
+        <dd><?= e($SITE['contact']['address']) ?></dd>
       </dl>
     </div>
     <div class="info-panel">

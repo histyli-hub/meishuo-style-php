@@ -33,12 +33,19 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<!-- Section 1: Welcome to the world of MEISHUO -->
-<section class="welcome-sec"<?= $RECT_BG ? ' style="background-image:url(\'' . e($RECT_BG) . '\');"' : '' ?>>
+<!-- Section 1: Welcome to the world of MEISHUO (Clean 2-column layout, zero text overlap) -->
+<section class="welcome-sec">
   <div class="site-container welcome-sec__inner">
-    <h2 class="welcome-sec__title"><?= e($SITE['intro_heading']) ?></h2>
-    <h3 class="welcome-sec__sub"><?= e($SITE['intro_sub']) ?></h3>
-    <p class="welcome-sec__text"><?= e($SITE['intro_text']) ?></p>
+    <div class="welcome-sec__copy">
+      <h2 class="welcome-sec__title"><?= e($SITE['intro_heading']) ?></h2>
+      <h3 class="welcome-sec__sub"><?= e($SITE['intro_sub']) ?></h3>
+      <p class="welcome-sec__text"><?= e($SITE['intro_text']) ?></p>
+    </div>
+    <?php if (!empty($RECT_BG)): ?>
+      <div class="welcome-sec__media">
+        <img src="<?= e($RECT_BG) ?>" alt="<?= e($SITE['brand']) ?> production base" loading="lazy">
+      </div>
+    <?php endif; ?>
   </div>
 </section>
 
