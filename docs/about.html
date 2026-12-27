@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Contacts | MIDAS</title>
+  <meta name="description" content="Manufacturer of professional mobile and modular crushing, screening, washing, and conveying plants for mining, aggregates, and recycling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="MIDAS Home">
+      <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" stroke="#FABE00" stroke-width="2.2" fill="#2C2C2C"/>
+        <path d="M8 21V11L13.5 17L16 13.5L18.5 17L24 11V21" stroke="#FABE00" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+      <span class="brand-text">MIDAS</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item has-dropdown">
+          <a class="nav-link" href="catalog.html">Catalogue
+            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
+            <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
+            <li><a href="catalog.html?cat=modular">Modular plants</a></li>
+            <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
+            <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
+            <li><a href="catalog.html?cat=special">Special equipment</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="index.html#strengths">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
+        <li class="nav-item is-active"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html#contacts">Contacts</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+          <span id="currentLang">EN</span>
+          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+      </div>
+      <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-banner">
+  <div class="container">
+    <h1 class="page-title">About MIDAS</h1>
+    <p class="page-subtitle">MIDAS Engineering Machinery and Equipment Co. Ltd designs and builds industrial crushing, screening, and washing plants.</p>
+  </div>
+</section>
+<section class="section section-light" id="presence">
+  <div class="container split-grid">
+    <div>
+      <h2 class="section-title">Manufacturing built for demanding quarries</h2>
+      <p class="body-text">Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.</p>
+      <p class="body-text">We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.</p>
+    </div>
+    <div class="info-panel" id="certificates">
+      <h3 class="panel-heading">Documentation and compliance</h3>
+      <ul class="clean-list">
+        <li>Factory acceptance inspection reports</li>
+        <li>Operator, safety, and maintenance manuals</li>
+        <li>Electrical and hydraulic schematic packages</li>
+        <li>Spare parts catalogues with serial tracking</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section section-surface" id="service">
+  <div class="container">
+    <h2 class="section-title">Lifecycle service and support</h2>
+    <div class="strengths-grid strengths-light"><div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
+<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
+<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
+<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
+<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
+<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div>
+  </div>
+</section>
+<section class="section section-light" id="contacts">
+  <div class="container split-grid">
+    <div>
+      <h2 class="section-title">Contact us</h2>
+      <p class="body-text">Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p>
+      <dl class="contact-dl">
+        <dt>Head office</dt><dd>No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</dd>
+        <dt>Phone (China)</dt><dd><a href="tel:+8637155597999">+86 371 55597999</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@midas-minerals.com">info@midas-minerals.com</a></dd>
+      </dl>
+    </div>
+    <div class="info-panel">
+      <h3 class="panel-heading">Send a direct inquiry</h3>
+      <form class="inquiry-form inline-inquiry" novalidate>
+        <input type="hidden" name="type" value="quote">
+        <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off">
+        <div class="form-group"><label for="pageName">Full name</label><input id="pageName" name="name" type="text" placeholder="Your name" required></div>
+        <div class="form-group"><label for="pagePhone">Phone / WhatsApp</label><input id="pagePhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div>
+        <div class="form-group"><label for="pageMessage">Requirements</label><textarea id="pageMessage" name="message" rows="3" placeholder="Tell us about your project"></textarea></div>
+        <button class="btn btn-primary btn-block" type="submit">Submit inquiry</button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col footer-brand-col">
+      <a class="brand brand-footer" href="index.html">
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" stroke="#FABE00" stroke-width="2.2" fill="#2C2C2C"/>
+          <path d="M8 21V11L13.5 17L16 13.5L18.5 17L24 11V21" stroke="#FABE00" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+        <span class="brand-text">MIDAS</span>
+      </a>
+      <p class="footer-desc">MIDAS Engineering Machinery and Equipment Co. Ltd</p>
+      <address class="footer-address">No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
+      <div class="footer-contacts">
+        <a href="tel:+8637155597999">+86 371 55597999</a>
+        <a href="mailto:info@midas-minerals.com">info@midas-minerals.com</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Equipment</h3>
+      <ul class="footer-links">
+        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
+        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
+        <li><a href="catalog.html?cat=modular">Modular plants</a></li>
+        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
+        <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
+        <li><a href="catalog.html?cat=special">Special equipment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Company</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">Company history</a></li>
+        <li><a href="index.html#news">Company news</a></li>
+        <li><a href="about.html#presence">Completed projects</a></li>
+        <li><a href="about.html#certificates">Documents &amp; certificates</a></li>
+        <li><button type="button" class="footer-link-btn" data-open-modal="dealer">Become a dealer</button></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Service &amp; support</h3>
+      <ul class="footer-links">
+        <li><a href="about.html#service">Genuine spare parts</a></li>
+        <li><a href="about.html#service">Telematics Link Pro</a></li>
+        <li><a href="about.html#service">Service &amp; warranty</a></li>
+        <li><a href="about.html#service">Training programs</a></li>
+        <li><button type="button" class="footer-link-btn" data-open-modal="callback">Request a callback</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p class="copyright">&copy; 2026 MIDAS. All rights reserved. (Static preview &mdash; PHP source in repo root)</p>
+      <ul class="policy-list">
+        <li><a href="about.html#contacts">Privacy policy</a></li>
+        <li><a href="about.html#contacts">Cookie policy</a></li>
+        <li><a href="about.html#contacts">Terms of use</a></li>
+        <li><a href="about.html#contacts">Personal data consent</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="modal-backdrop" id="inquiryModal" aria-hidden="true">
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Close dialog">&times;</button>
+    <h2 class="modal-title" id="modalTitle">Order MIDAS equipment</h2>
+    <p class="modal-subtitle" id="modalSubtitle">Share your material, target capacity, and contact details for a tailored proposal.</p>
+    <form id="inquiryForm" class="inquiry-form" novalidate>
+      <input type="hidden" name="type" id="inquiryType" value="quote">
+      <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off">
+      <div class="form-group"><label for="inqName">Full name</label><input id="inqName" name="name" type="text" placeholder="Your name" required></div>
+      <div class="form-row">
+        <div class="form-group"><label for="inqPhone">Phone / WhatsApp</label><input id="inqPhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div>
+        <div class="form-group"><label for="inqEmail">Business email</label><input id="inqEmail" name="email" type="email" placeholder="name@company.com"></div>
+      </div>
+      <div class="form-group"><label for="inqMessage">Project details</label><textarea id="inqMessage" name="message" rows="3" placeholder="Equipment series, rock type, required t/h capacity, destination country"></textarea></div>
+      <button class="btn btn-primary btn-block" type="submit" id="inquirySubmit">Send request</button>
+      <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+<div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie consent" hidden>
+  <div class="container cookie-inner">
+    <p>We use essential cookies to keep this site reliable and remember your language preference.</p>
+    <button class="btn btn-primary btn-sm" type="button" id="cookieAccept">Accept</button>
+  </div>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
