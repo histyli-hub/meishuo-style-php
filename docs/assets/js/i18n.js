@@ -26,6 +26,14 @@
     'Innovative crushing and screening technologies': '创新矿山破碎与筛分技术',
     'Professional mobile, wheeled, and modular plants engineered for high-output mining, aggregates, and recycling operations.': '专业履带式、轮胎式移动及模块化破筛生产线，面向高产能矿山开采、砂石骨料与建筑垃圾再生。',
     'Explore product range': '浏览全系设备',
+    'Welcome to the world of MEISHUO': '欢迎来到 MEISHUO 世界',
+    'Manufacturer of professional crushing and screening equipment': '专业矿山破碎与筛分装备制造商',
+    'Equipment series': '设备系列',
+    'Max plant capacity': '最高产线产能',
+    'Regional support hubs': '区域服务中心',
+    '4 countries': '4 个国家',
+    'View all →': '查看全部 →',
+    'Full-line crushing, screening, washing, and material-handling equipment organized by plant type.': '按设备结构与底盘类型分区展示全套破碎、筛分、洗砂与输送装备。',
 
     // Product Range Section
     'Product range': '全系产品',

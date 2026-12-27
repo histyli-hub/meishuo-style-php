@@ -18,6 +18,33 @@ $activeNav = $activeNav ?? 'home';
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<!-- Slim Dark Utility Topbar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <a href="tel:<?= e($SITE['contact']['phone_hr']) ?>"><?= e($SITE['contact']['phone']) ?></a>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <a href="mailto:<?= e($SITE['contact']['email']) ?>"><?= e($SITE['contact']['email']) ?></a>
+    </div>
+    <div class="topbar-right">
+      <div class="lang-switch">
+        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+          <span id="currentLang">EN</span>
+          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox">
+          <?php foreach ($SITE['languages'] as $lang): ?>
+            <li><button type="button" data-lang="<?= e($lang['label']) ?>"><?= e($lang['label']) ?> &middot; <?= e($lang['name']) ?></button></li>
+          <?php endforeach; ?>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Crisp White Main Navigation Header -->
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="index.php" aria-label="<?= e($SITE['brand']) ?> Home">
@@ -50,22 +77,7 @@ $activeNav = $activeNav ?? 'home';
     </nav>
 
     <div class="header-actions">
-      <div class="lang-switch">
-        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
-          <span id="currentLang">EN</span>
-          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
-            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-          </svg>
-        </button>
-        <ul class="lang-menu" id="langMenu" role="listbox">
-          <?php foreach ($SITE['languages'] as $lang): ?>
-            <li><button type="button" data-lang="<?= e($lang['label']) ?>"><?= e($lang['label']) ?> &middot; <?= e($lang['name']) ?></button></li>
-          <?php endforeach; ?>
-        </ul>
-      </div>
-
       <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
-
       <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>

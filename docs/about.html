@@ -11,6 +11,24 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <a href="tel:+8637155597999">+86 371 55597999</a>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+    </div>
+    <div class="topbar-right">
+      <div class="lang-switch">
+        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+          <span id="currentLang">EN</span>
+          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+      </div>
+    </div>
+  </div>
+</div>
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="MEISHUO Home">
@@ -39,13 +57,6 @@
       </ul>
     </nav>
     <div class="header-actions">
-      <div class="lang-switch">
-        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
-          <span id="currentLang">EN</span>
-          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        </button>
-        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
-      </div>
       <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
       <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -53,24 +64,22 @@
 </header>
 <main>
 <section class="page-banner"><div class="container"><h1 class="page-title">About MEISHUO</h1><p class="page-subtitle">MEISHUO Engineering Machinery and Equipment Co. Ltd designs and builds industrial crushing, screening, and washing plants.</p></div></section>
-<section class="section section-light" id="presence"><div class="container split-grid"><div><h2 class="section-title">Manufacturing built for demanding quarries</h2><p class="body-text">Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.</p><p class="body-text">We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.</p></div><div class="info-panel" id="certificates"><h3 class="panel-heading">Documentation and compliance</h3><ul class="clean-list"><li>Factory acceptance inspection reports</li>
+<section class="section section-white" id="presence"><div class="container split-grid"><div><h2 class="section-title">Manufacturing built for demanding quarries</h2><p class="body-text">Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.</p><p class="body-text">We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.</p></div><div class="info-panel" id="certificates"><h3 class="panel-heading">Documentation and compliance</h3><ul class="clean-list"><li>Factory acceptance inspection reports</li>
 <li>Operator, safety, and maintenance manuals</li>
 <li>Electrical and hydraulic schematic packages</li>
 <li>Spare parts catalogues with serial tracking</li></ul></div></div></section>
-<section class="section section-surface" id="service"><div class="container"><h2 class="section-title">Lifecycle service and support</h2><div class="strengths-grid strengths-light"><div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div></div></section>
-<section class="section section-light" id="contacts"><div class="container split-grid"><div><h2 class="section-title">Contact us</h2><p class="body-text">Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p><dl class="contact-dl"><dt>Head office</dt><dd>No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</dd><dt>Phone (China)</dt><dd><a href="tel:+8637155597999">+86 371 55597999</a></dd><dt>Email</dt><dd><a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a></dd></dl></div><div class="info-panel"><h3 class="panel-heading">Send a direct inquiry</h3><form class="inquiry-form inline-inquiry" novalidate><input type="hidden" name="type" value="quote"><input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off"><div class="form-group"><label for="pageName">Full name</label><input id="pageName" name="name" type="text" placeholder="Your name" required></div><div class="form-group"><label for="pagePhone">Phone / WhatsApp</label><input id="pagePhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div><div class="form-group"><label for="pageMessage">Requirements</label><textarea id="pageMessage" name="message" rows="3" placeholder="Tell us about your project"></textarea></div><button class="btn btn-primary btn-block" type="submit">Submit inquiry</button><p class="form-feedback" role="status" aria-live="polite"></p></form></div></div></section>
+<section class="section section-light-alt" id="service"><div class="container"><h2 class="section-title">Lifecycle service and support</h2><div class="strengths-grid"><div class="strength-card"><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
+<div class="strength-card"><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
+<div class="strength-card"><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
+<div class="strength-card"><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
+<div class="strength-card"><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
+<div class="strength-card"><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div></div></section>
+<section class="section section-white" id="contacts"><div class="container split-grid"><div><h2 class="section-title">Contact us</h2><p class="body-text">Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p><dl class="contact-dl"><dt>Head office</dt><dd>No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</dd><dt>Phone (China)</dt><dd><a href="tel:+8637155597999">+86 371 55597999</a></dd><dt>Email</dt><dd><a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a></dd></dl></div><div class="info-panel"><h3 class="panel-heading">Send a direct inquiry</h3><form class="inquiry-form inline-inquiry" novalidate><input type="hidden" name="type" value="quote"><input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off"><div class="form-group"><label for="pageName">Full name</label><input id="pageName" name="name" type="text" placeholder="Your name" required></div><div class="form-group"><label for="pagePhone">Phone / WhatsApp</label><input id="pagePhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div><div class="form-group"><label for="pageMessage">Requirements</label><textarea id="pageMessage" name="message" rows="3" placeholder="Tell us about your project"></textarea></div><button class="btn btn-primary btn-block" type="submit">Submit inquiry</button><p class="form-feedback" role="status" aria-live="polite"></p></form></div></div></section>
 </main>
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-col footer-brand-col">
-      <a class="brand brand-footer" href="index.html">
-        <img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO">
-      </a>
+      <a class="brand brand-footer" href="index.html"><img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
       <p class="footer-desc">MEISHUO Engineering Machinery and Equipment Co. Ltd</p>
       <address class="footer-address">No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
       <div class="footer-contacts">

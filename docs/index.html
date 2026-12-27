@@ -11,6 +11,24 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <a href="tel:+8637155597999">+86 371 55597999</a>
+      <span class="topbar-sep" aria-hidden="true">|</span>
+      <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+    </div>
+    <div class="topbar-right">
+      <div class="lang-switch">
+        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+          <span id="currentLang">EN</span>
+          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+      </div>
+    </div>
+  </div>
+</div>
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="MEISHUO Home">
@@ -39,13 +57,6 @@
       </ul>
     </nav>
     <div class="header-actions">
-      <div class="lang-switch">
-        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
-          <span id="currentLang">EN</span>
-          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        </button>
-        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
-      </div>
       <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
       <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -53,22 +64,45 @@
 </header>
 <main>
 <section class="hero" aria-label="Hero">
-  <div class="hero-backdrop" style="background-image: linear-gradient(90deg, rgba(16,19,22,0.9) 0%, rgba(16,19,22,0.68) 46%, rgba(16,19,22,0.25) 100%), url('assets/images/hero-quarry.jpg');" aria-hidden="true"></div>
+  <div class="hero-backdrop" style="background-image: linear-gradient(90deg, rgba(20,23,26,0.88) 0%, rgba(20,23,26,0.62) 48%, rgba(20,23,26,0.22) 100%), url('assets/images/hero-quarry.jpg');" aria-hidden="true"></div>
   <div class="container hero-inner">
     <h1 class="hero-title">Innovative crushing and screening technologies</h1>
     <p class="hero-copy">Professional mobile, wheeled, and modular plants engineered for high-output mining, aggregates, and recycling operations.</p>
-    <div class="hero-cta"><a class="btn btn-primary btn-lg" href="catalog.html">Explore product range</a></div>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg" href="#catalogue">Explore product range</a>
+      <button class="btn btn-outline-light btn-lg" type="button" data-open-modal="quote">Get a quote</button>
+    </div>
   </div>
 </section>
-<section class="section section-light" id="catalogue">
+<section class="intro-strip">
+  <div class="container intro-grid">
+    <div class="intro-left">
+      <h2 class="intro-title">Welcome to the world of MEISHUO</h2>
+      <p class="intro-sub">Manufacturer of professional crushing and screening equipment</p>
+    </div>
+    <div class="intro-right">
+      <div class="intro-stat"><strong>11+</strong><span>Equipment series</span></div>
+      <div class="intro-stat"><strong>600 t/h</strong><span>Max plant capacity</span></div>
+      <div class="intro-stat"><strong>4 countries</strong><span>Regional support hubs</span></div>
+    </div>
+  </div>
+</section>
+<section class="catalogue-wrap" id="catalogue">
   <div class="container">
-    <div class="section-head"><h2 class="section-title">Product range</h2><p class="section-subtitle">Full-line crushing, screening, washing, and material-handling equipment designed for continuous quarry duty.</p></div>
-    <div class="filter-tabs" role="tablist" aria-label="Equipment categories"><button type="button" role="tab" class="filter-tab is-active" aria-selected="true" data-filter="all">All equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="crawler">Crawler-mounted mobile</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="wheeled">Wheel-mounted mobile</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="modular">Modular plants</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="washing">Washing equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="dust">Dust extraction</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="special">Special equipment</button></div>
-    <div class="product-grid" id="productGrid"><article class="product-card" data-category="crawler">
+    <div class="catalogue-header">
+      <h2 class="section-title">Product range</h2>
+      <p class="section-subtitle">Full-line crushing, screening, washing, and material-handling equipment organized by plant type.</p>
+    </div>
+    <div class="category-block" id="cat-crawler">
+  <div class="category-block-head">
+    <h3 class="category-heading">Crawler-mounted mobile</h3>
+    <a class="category-all-link" href="catalog.html?cat=crawler">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-3"><article class="product-card" data-category="crawler">
   <div class="product-media"><img src="assets/images/jaw-crusher.jpg" alt="MJ Series Tracked jaw crushers" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MJ Series &middot; Up to 450 t/h</p>
-    <h3 class="product-title">Tracked jaw crushers</h3>
+    <h4 class="product-title">Tracked jaw crushers</h4>
     <p class="product-summary">High-throughput primary crushing on heavy-duty crawler tracks for quarries and demolition recycling.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MJ Series - Tracked jaw crushers">Request specs &amp; quote &rarr;</button>
   </div>
@@ -77,7 +111,7 @@
   <div class="product-media"><img src="assets/images/impact-crusher.jpg" alt="MI Series Tracked impact crushers" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MI Series &middot; Up to 400 t/h</p>
-    <h3 class="product-title">Tracked impact crushers</h3>
+    <h4 class="product-title">Tracked impact crushers</h4>
     <p class="product-summary">Versatile HSI rotors engineered for limestone, asphalt, and reinforced concrete recycling.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MI Series - Tracked impact crushers">Request specs &amp; quote &rarr;</button>
   </div>
@@ -86,7 +120,7 @@
   <div class="product-media"><img src="assets/images/cone-crusher.jpg" alt="MC Series Tracked cone crushers" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MC Series &middot; Up to 380 t/h</p>
-    <h3 class="product-title">Tracked cone crushers</h3>
+    <h4 class="product-title">Tracked cone crushers</h4>
     <p class="product-summary">Precision secondary and tertiary crushing for hard abrasive rock with automated CSS control.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MC Series - Tracked cone crushers">Request specs &amp; quote &rarr;</button>
   </div>
@@ -95,7 +129,7 @@
   <div class="product-media"><img src="assets/images/vsi-crusher.jpg" alt="MV Series Tracked VSI cubizer crushers" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MV Series &middot; Up to 280 t/h</p>
-    <h3 class="product-title">Tracked VSI cubizer crushers</h3>
+    <h4 class="product-title">Tracked VSI cubizer crushers</h4>
     <p class="product-summary">Superior cubical aggregate shaping and manufactured sand production on a mobile chassis.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MV Series - Tracked VSI cubizer crushers">Request specs &amp; quote &rarr;</button>
   </div>
@@ -104,7 +138,7 @@
   <div class="product-media"><img src="assets/images/hero-quarry.jpg" alt="TX Series Crushing and screening complexes" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">TX Series &middot; Up to 350 t/h</p>
-    <h3 class="product-title">Crushing and screening complexes</h3>
+    <h4 class="product-title">Crushing and screening complexes</h4>
     <p class="product-summary">Integrated single-machine plant enabling crushing and sizing without intermediate rehandling.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="TX Series - Crushing and screening complexes">Request specs &amp; quote &rarr;</button>
   </div>
@@ -113,70 +147,96 @@
   <div class="product-media"><img src="assets/images/screening-plant.jpg" alt="MS / MSZ Series Tracked scalping and inclined screens" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MS / MSZ Series &middot; Up to 600 t/h</p>
-    <h3 class="product-title">Tracked scalping and inclined screens</h3>
+    <h4 class="product-title">Tracked scalping and inclined screens</h4>
     <p class="product-summary">Multi-deck screening units built for high-volume separation of aggregates, ore, and soil.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MS / MSZ Series - Tracked scalping and inclined screens">Request specs &amp; quote &rarr;</button>
   </div>
-</article>
-<article class="product-card" data-category="wheeled">
+</article></div>
+</div><div class="category-block" id="cat-wheeled">
+  <div class="category-block-head">
+    <h3 class="category-heading">Wheel-mounted mobile</h3>
+    <a class="category-all-link" href="catalog.html?cat=wheeled">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-single"><article class="product-card" data-category="wheeled">
   <div class="product-media"><img src="assets/images/wheel-crusher.jpg" alt="CJ Series Wheel-mounted jaw crushing plants" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">CJ Series &middot; Up to 320 t/h</p>
-    <h3 class="product-title">Wheel-mounted jaw crushing plants</h3>
+    <h4 class="product-title">Wheel-mounted jaw crushing plants</h4>
     <p class="product-summary">Road-towable crushing stations combining rapid highway relocation with compact site setup.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="CJ Series - Wheel-mounted jaw crushing plants">Request specs &amp; quote &rarr;</button>
   </div>
-</article>
-<article class="product-card" data-category="modular">
+</article></div>
+</div><div class="category-block" id="cat-modular">
+  <div class="category-block-head">
+    <h3 class="category-heading">Modular plants</h3>
+    <a class="category-all-link" href="catalog.html?cat=modular">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-single"><article class="product-card" data-category="modular">
   <div class="product-media"><img src="assets/images/modular-plant.jpg" alt="SJ / SC / SI Series Modular crushing plants" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">SJ / SC / SI Series &middot; 150 to 500 t/h</p>
-    <h3 class="product-title">Modular crushing plants</h3>
+    <h4 class="product-title">Modular crushing plants</h4>
     <p class="product-summary">Skid-mounted jaw, impact, and cone stations designed for fast foundation-free assembly.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="SJ / SC / SI Series - Modular crushing plants">Request specs &amp; quote &rarr;</button>
   </div>
-</article>
-<article class="product-card" data-category="washing">
+</article></div>
+</div><div class="category-block" id="cat-washing">
+  <div class="category-block-head">
+    <h3 class="category-heading">Washing equipment</h3>
+    <a class="category-all-link" href="catalog.html?cat=washing">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-single"><article class="product-card" data-category="washing">
   <div class="product-media"><img src="assets/images/washing-plant.jpg" alt="LDT / SSF Series Washing and dewatering plants" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">LDT / SSF Series &middot; Up to 250 t/h</p>
-    <h3 class="product-title">Washing and dewatering plants</h3>
+    <h4 class="product-title">Washing and dewatering plants</h4>
     <p class="product-summary">Closed-loop aggregate rinsing, fines recovery, and high-frequency dewatering screens.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="LDT / SSF Series - Washing and dewatering plants">Request specs &amp; quote &rarr;</button>
   </div>
-</article>
-<article class="product-card" data-category="dust">
+</article></div>
+</div><div class="category-block" id="cat-dust">
+  <div class="category-block-head">
+    <h3 class="category-heading">Dust extraction</h3>
+    <a class="category-all-link" href="catalog.html?cat=dust">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-single"><article class="product-card" data-category="dust">
   <div class="product-media"><img src="assets/images/dust-extraction.jpg" alt="DX Series Dust extraction systems" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">DX Series &middot; Custom airflow</p>
-    <h3 class="product-title">Dust extraction systems</h3>
+    <h4 class="product-title">Dust extraction systems</h4>
     <p class="product-summary">Industrial pulse-jet filtration and spray suppression keeping quarry operations compliant.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="DX Series - Dust extraction systems">Request specs &amp; quote &rarr;</button>
   </div>
-</article>
-<article class="product-card" data-category="special">
+</article></div>
+</div><div class="category-block" id="cat-special">
+  <div class="category-block-head">
+    <h3 class="category-heading">Special equipment</h3>
+    <a class="category-all-link" href="catalog.html?cat=special">View all &rarr;</a>
+  </div>
+  <div class="product-grid grid-single"><article class="product-card" data-category="special">
   <div class="product-media"><img src="assets/images/conveyor-stacker.jpg" alt="MBC / MHF Series Conveyors, feeders, and cabins" loading="lazy"></div>
   <div class="product-body">
     <p class="product-meta">MBC / MHF Series &middot; Full plant range</p>
-    <h3 class="product-title">Conveyors, feeders, and cabins</h3>
+    <h4 class="product-title">Conveyors, feeders, and cabins</h4>
     <p class="product-summary">Tracked stackers, trommels, magnetic separators, diesel generators, and operator control cabins.</p>
     <button type="button" class="product-action" data-open-modal="quote" data-prefill="MBC / MHF Series - Conveyors, feeders, and cabins">Request specs &amp; quote &rarr;</button>
   </div>
 </article></div>
+</div>
   </div>
 </section>
-<section class="section section-dark" id="strengths">
+<section class="section section-white" id="strengths">
   <div class="container">
     <div class="section-head"><h2 class="section-title">Trusted by customers</h2><p class="section-subtitle">Engineered, load-tested, and supported across production facilities and regional service hubs.</p></div>
-    <div class="strengths-grid"><div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
-<div class="strength-item"><span class="strength-bar" aria-hidden="true"></span><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div>
+    <div class="strengths-grid"><div class="strength-card"><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
+<div class="strength-card"><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
+<div class="strength-card"><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
+<div class="strength-card"><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
+<div class="strength-card"><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
+<div class="strength-card"><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div>
   </div>
 </section>
-<section class="section section-surface" id="news">
+<section class="section section-light-alt" id="news">
   <div class="container">
     <div class="section-head"><h2 class="section-title">News and updates</h2><p class="section-subtitle">Recent plant commissionings, technical guides, and exhibition highlights.</p></div>
     <div class="news-grid"><article class="news-card"><p class="news-date">December 2026</p><h3 class="news-title">Season greetings to partners and quarry operators worldwide</h3><p class="news-excerpt">Thank you for trusting our engineering and service teams across demanding aggregate and mining projects this year.</p></article>
@@ -197,9 +257,7 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-col footer-brand-col">
-      <a class="brand brand-footer" href="index.html">
-        <img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO">
-      </a>
+      <a class="brand brand-footer" href="index.html"><img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
       <p class="footer-desc">MEISHUO Engineering Machinery and Equipment Co. Ltd</p>
       <address class="footer-address">No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
       <div class="footer-contacts">
