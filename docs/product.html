@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   });
   const lang = localStorage.getItem('meishuo_lang') || 'EN';
-  if (window.applyLanguage && lang !== 'EN') window.applyLanguage(lang);
+  if (window.applyLanguage && lang !== 'EN') window.applyLanguage(lang, true);
 });
 </script>
 </main>
@@ -242,3 +242,4 @@ document.addEventListener('DOMContentLoaded', async () => {
 <script src="assets/js/main.js"></script>
 </body>
 </html>
+

@@ -185,9 +185,10 @@
     TR: { 'Home': 'Ana Sayfa', 'Catalogue': 'Katalog', 'Solutions': 'Çözümler', 'News': 'Haberler', 'About': 'Hakkımızda', 'Contacts': 'İletişim', 'Get a quote': 'Teklif Al' },
   };
 
-  const originalNodes = [];
-  function captureOriginals() {
-    if (originalNodes.length) return;
+  let originalNodes = [];
+  function captureOriginals(forceRescan) {
+    if (originalNodes.length && !forceRescan) return;
+    originalNodes = [];
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
         const tag = node.parentElement ? node.parentElement.tagName : '';
@@ -201,8 +202,8 @@
     }
   }
 
-  window.applyLanguage = function applyLanguage(lang) {
-    captureOriginals();
+  window.applyLanguage = function applyLanguage(lang, forceRescan = false) {
+    captureOriginals(forceRescan);
     const code = (lang || 'EN').toUpperCase();
     document.documentElement.lang = code === 'ZH' ? 'zh-CN' : code.toLowerCase();
     originalNodes.forEach(({ node, raw, trimmed }) => {
