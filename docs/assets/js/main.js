@@ -19,13 +19,14 @@
     });
   }
 
-  // 3. Language switcher UI
+  // 3. Language switcher UI + live i18n translation
   const langBtn = document.getElementById('langBtn');
   const langMenu = document.getElementById('langMenu');
   const currentLang = document.getElementById('currentLang');
   if (langBtn && langMenu && currentLang) {
-    const saved = localStorage.getItem('meishuo_lang');
-    if (saved) currentLang.textContent = saved;
+    const saved = localStorage.getItem('meishuo_lang') || 'EN';
+    currentLang.textContent = saved;
+    if (window.applyLanguage) window.applyLanguage(saved);
 
     langBtn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -38,6 +39,7 @@
         const code = btn.dataset.lang;
         currentLang.textContent = code;
         localStorage.setItem('meishuo_lang', code);
+        if (window.applyLanguage) window.applyLanguage(code);
         langMenu.classList.remove('is-open');
         langBtn.setAttribute('aria-expanded', 'false');
       });
