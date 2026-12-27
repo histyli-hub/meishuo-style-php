@@ -48,10 +48,20 @@ $SITE = [
                 ['label' => 'Special equipment', 'href' => 'catalog.php?cat=special'],
             ],
         ],
-        ['label' => 'Solutions', 'href' => 'index.php#strengths', 'key' => 'solutions'],
-        ['label' => 'News', 'href' => 'index.php#news', 'key' => 'news'],
         ['label' => 'About', 'href' => 'about.php', 'key' => 'about'],
-        ['label' => 'Contacts', 'href' => 'about.php#contacts', 'key' => 'contacts'],
+        ['label' => 'Support', 'href' => 'about.php#service', 'key' => 'support'],
+        ['label' => 'Solutions', 'href' => 'index.php#strengths', 'key' => 'solutions'],
+        [
+            'label' => 'Contacts',
+            'href'  => 'about.php#contacts',
+            'key'   => 'contacts',
+            'children' => [
+                ['label' => 'Contacts', 'href' => 'about.php#contacts'],
+                ['label' => 'Become a MEISHUO dealer', 'href' => 'dealer.php'],
+                ['label' => 'Representative offices', 'href' => 'dealer.php#offices'],
+            ],
+        ],
+        ['label' => 'Personal Center', 'href' => 'account.php', 'key' => 'account'],
     ],
     'footer_company' => [
         ['label' => 'Company history', 'href' => 'about.php'],

@@ -144,7 +144,7 @@
       }
 
       try {
-        const data = { ok: true, message: 'Demo preview mode (GitHub Pages does not run PHP). Deploy the root PHP files on a PHP host to save inquiries.' };
+        const data = { ok: true, message: 'Demo preview mode (GitHub Pages does not run PHP). Deploy the root PHP files on a PHP host to save submissions.' };
         if (feedback) {
           feedback.textContent = data.ok ? data.message : (data.error || 'Submission failed.');
           feedback.className = data.ok ? 'form-feedback is-ok' : 'form-feedback is-err';

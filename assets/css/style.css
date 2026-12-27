@@ -838,6 +838,137 @@ button, input, textarea { font-family: inherit; font-size: inherit; }
   .models-grid { grid-template-columns: 1fr; }
 }
 
+/* ========================================================
+   DEALER WIZARD & PERSONAL CENTER (account.php / dealer.php)
+   ======================================================== */
+.dealer-layout, .account-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.dealer-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.dealer-side-card {
+  background: #fff;
+  border: 1px solid var(--cream-border);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.dealer-side-card h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--dark);
+}
+.dealer-side-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border: 1px solid var(--cream-border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.dealer-side-link:hover, .dealer-side-link.is-active {
+  background: var(--cream);
+  border-color: var(--gold-1);
+  color: var(--dark);
+}
+.wizard-progress {
+  background: #fff;
+  border: 1px solid var(--cream-border);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+}
+.wizard-progress__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.wizard-progress__top span { color: var(--muted); font-size: 13px; }
+.wizard-bar {
+  height: 8px;
+  border-radius: 99px;
+  background: #ece8dc;
+  overflow: hidden;
+}
+.wizard-bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+  transition: width 0.25s ease;
+}
+.dealer-wizard { display: flex; flex-direction: column; gap: 16px; }
+.wizard-card, .account-card {
+  background: #fff;
+  border: 1px solid var(--cream-border);
+  border-radius: 12px;
+  padding: 22px 24px;
+}
+.wizard-card__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.wizard-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #f5ecd2;
+  color: var(--gold-text);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.wizard-card__head h2, .account-card h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 19px;
+}
+.wizard-card__head p { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.dealer-wizard select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #d8d2c2;
+  border-radius: 6px;
+  background: #fff;
+}
+.offices-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.auth-panel { display: none; max-width: 640px; }
+.auth-panel.is-active { display: block; }
+.muted-note { color: var(--muted); font-size: 13px; margin: 4px 0 16px; }
+@media (max-width: 900px) {
+  .dealer-layout, .account-grid, .offices-grid { grid-template-columns: 1fr; }
+}
+
 /* Responsive */
 @media (max-width: 1180px) {
   .mhd__tagline { display: none; }

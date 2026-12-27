@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -41,10 +41,18 @@
             <a class="mhd__sublink" href="catalog.html?cat=special">Special equipment</a>
           </div>
         </li>
-        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#strengths">Solutions</a></div></li>
-        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#news">News</a></div></li>
         <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html">About</a></div></li>
-        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html#contacts">Contacts</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html#service">Support</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#strengths">Solutions</a></div></li>
+        <li class="mhd__item has-sub">
+          <div class="mhd__row"><a class="mhd__link" href="about.html#contacts">Contacts <svg class="mhd__caret-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></a></div>
+          <div class="mhd__sub">
+            <a class="mhd__sublink" href="about.html#contacts">Contacts</a>
+            <a class="mhd__sublink" href="dealer.html">Become a MEISHUO dealer</a>
+            <a class="mhd__sublink" href="dealer.html#offices">Representative offices</a>
+          </div>
+        </li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="account.html">Personal Center</a></div></li>
       </ul>
       <div class="mhd__nav-lang">
         <div class="lang-switch">
@@ -61,17 +69,7 @@
 <div class="mhd-spacer" aria-hidden="true"></div>
 <main>
 <div id="productDetailRoot">
-  <section class="series-banner" id="pdBanner">
-    <div class="series-banner__overlay" aria-hidden="true"></div>
-    <div class="site-container series-banner__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span>/</span>
-        <a id="pdCatLink" href="catalog.html">Catalogue</a><span>/</span>
-        <span id="pdCrumb">Loading...</span>
-      </nav>
-      <h1 class="series-banner__title" id="pdTitle">Equipment details</h1>
-    </div>
-  </section>
+  <section class="series-banner" id="pdBanner"><div class="series-banner__overlay" aria-hidden="true"></div><div class="site-container series-banner__inner"><nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><a id="pdCatLink" href="catalog.html">Catalogue</a><span>/</span><span id="pdCrumb">Loading...</span></nav><h1 class="series-banner__title" id="pdTitle">Equipment details</h1></div></section>
   <section class="series-intro"><div class="site-container"><p class="series-intro__text" id="pdIntro"></p></div></section>
   <section class="models-sec"><div class="site-container" id="pdModelsWrap"></div></section>
   <section class="diagram-sec" id="pdDiagramSec" hidden><div class="site-container"><h2 class="range-sec__title">Working principle diagram</h2><div class="diagram-frame"><img id="pdDiagramImg" alt="Working diagram"></div></div></section>
@@ -80,78 +78,29 @@
 <script>
 document.addEventListener('DOMContentLoaded', async () => {
   const id = new URLSearchParams(location.search).get('id') || 'crawler-01';
-  const res = await fetch('assets/data/content.json');
-  const cms = await res.json();
+  const cms = await (await fetch('assets/data/content.json')).json();
   const products = cms.products || [];
   const p = products.find(x => x.id === id) || products[0];
   const detail = (cms.product_details || {})[p.id] || null;
-  const catLabel = (cms.categories || {})[p.cat] || 'Equipment';
   document.title = `${p.title} | ${cms.site.brand}`;
   document.getElementById('pdBanner').style.backgroundImage = `url('${(detail && detail.banner) || p.image}')`;
-  document.getElementById('pdCatLink').textContent = catLabel;
+  document.getElementById('pdCatLink').textContent = (cms.categories || {})[p.cat] || 'Equipment';
   document.getElementById('pdCatLink').href = `catalog.html?cat=${p.cat}`;
   document.getElementById('pdCrumb').textContent = p.title;
   document.getElementById('pdTitle').textContent = p.title;
-  document.getElementById('pdIntro').textContent = (detail && detail.intro_en) || `Engineered by ${cms.site.brand} for continuous heavy-duty quarry, mining, and construction recycling operations. Contact our engineering team for full configuration drawings, foundation notes, and capacity calculations matched to your material.`;
-
+  document.getElementById('pdIntro').textContent = (detail && detail.intro_en) || `Engineered by ${cms.site.brand} for continuous heavy-duty quarry, mining, and construction recycling operations.`;
   const wrap = document.getElementById('pdModelsWrap');
   if (detail && detail.models && detail.models.length) {
     wrap.innerHTML = `<div class="models-grid">${detail.models.map(m => {
       const s = m.specs || {};
-      return `<article class="model-card">
-        <div class="model-card__img"><img src="${m.image}" alt="${m.name}" loading="lazy"></div>
-        <div class="model-card__body">
-          <h3 class="model-card__title">${m.name}</h3>
-          <dl class="model-specs">
-            <div><dt>Capacity, t/h</dt><dd>${s.capacity || '-'}</dd></div>
-            <div><dt>Operating weight, t</dt><dd>${s.weight || '-'}</dd></div>
-            <div><dt>Max feed size, mm</dt><dd>${s.feed || '-'}</dd></div>
-            <div><dt>Crusher motor power, kW</dt><dd>${s.motor || '-'}</dd></div>
-            <div><dt>Diesel power, kW</dt><dd>${s.diesel || '-'}</dd></div>
-            <div><dt>Installed power, kW</dt><dd>${s.installed || '-'}</dd></div>
-          </dl>
-          <div class="model-card__actions">
-            <button type="button" class="model-link-btn" data-open-modal="quote" data-prefill="${m.name}">Read more...</button>
-            <button type="button" class="mhd__cta btn-sm" data-open-modal="quote" data-prefill="Order ${m.name}">Order</button>
-          </div>
-        </div>
-      </article>`;
+      return `<article class="model-card"><div class="model-card__img"><img src="${m.image}" alt="${m.name}" loading="lazy"></div><div class="model-card__body"><h3 class="model-card__title">${m.name}</h3><dl class="model-specs"><div><dt>Capacity, t/h</dt><dd>${s.capacity||'-'}</dd></div><div><dt>Operating weight, t</dt><dd>${s.weight||'-'}</dd></div><div><dt>Max feed size, mm</dt><dd>${s.feed||'-'}</dd></div><div><dt>Crusher motor power, kW</dt><dd>${s.motor||'-'}</dd></div><div><dt>Diesel power, kW</dt><dd>${s.diesel||'-'}</dd></div><div><dt>Installed power, kW</dt><dd>${s.installed||'-'}</dd></div></dl><div class="model-card__actions"><button type="button" class="model-link-btn" data-open-modal="quote" data-prefill="${m.name}">Read more...</button><button type="button" class="mhd__cta btn-sm" data-open-modal="quote" data-prefill="Order ${m.name}">Order</button></div></div></article>`;
     }).join('')}</div>`;
   } else {
-    wrap.innerHTML = `<div class="split-grid">
-      <div class="series-feature-img"><img src="${p.image}" alt="${p.title}"></div>
-      <div class="info-panel">
-        <h2 style="margin-top:0;">Technical highlights</h2>
-        <ul class="clean-list">
-          <li>Heavy-duty structural frame built for quarry &amp; mining shifts</li>
-          <li>High-efficiency hydraulic &amp; electrical drive protection</li>
-          <li>Quick transport mobilization and simplified maintenance access</li>
-          <li>Full commissioning, spare parts, and operator training support</li>
-        </ul>
-        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;">
-          <button type="button" class="mhd__cta" data-open-modal="quote" data-prefill="${p.title}">Request full datasheet &amp; quote</button>
-          <a class="mtrust__btn mtrust__btn--ghost" href="catalog.html?cat=${p.cat}">Back to category</a>
-        </div>
-      </div>
-    </div>`;
+    wrap.innerHTML = `<div class="split-grid"><div class="series-feature-img"><img src="${p.image}" alt="${p.title}"></div><div class="info-panel"><h2 style="margin-top:0;">Technical highlights</h2><ul class="clean-list"><li>Heavy-duty structural frame built for quarry &amp; mining shifts</li><li>High-efficiency hydraulic &amp; electrical drive protection</li><li>Quick transport mobilization and simplified maintenance access</li><li>Full commissioning, spare parts, and operator training support</li></ul><div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;"><button type="button" class="mhd__cta" data-open-modal="quote" data-prefill="${p.title}">Request full datasheet &amp; quote</button><a class="mtrust__btn mtrust__btn--ghost" href="catalog.html?cat=${p.cat}">Back to category</a></div></div></div>`;
   }
-  if (detail && detail.diagram) {
-    document.getElementById('pdDiagramImg').src = detail.diagram;
-    document.getElementById('pdDiagramSec').hidden = false;
-  }
-  const rel = products.filter(x => x.cat === p.cat && x.id !== p.id).slice(0, 4);
-  document.getElementById('pdRelated').innerHTML = rel.map(r =>
-    `<a class="mcard" href="product.html?id=${r.id}"><div class="mcard__img"><img src="${r.image}" alt="${r.title}" loading="lazy"></div><h4 class="mcard__title">${r.title}</h4></a>`
-  ).join('');
-  // Re-bind modal triggers & active language for injected nodes
-  document.querySelectorAll('#productDetailRoot [data-open-modal]').forEach(el => {
-    el.addEventListener('click', () => {
-      const m = document.getElementById('inquiryModal');
-      const msg = document.getElementById('inqMessage');
-      if (msg) msg.value = 'Interested in: ' + (el.dataset.prefill || '') + '\n';
-      if (m) { m.classList.add('is-open'); m.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
-    });
-  });
+  if (detail && detail.diagram) { document.getElementById('pdDiagramImg').src = detail.diagram; document.getElementById('pdDiagramSec').hidden = false; }
+  document.getElementById('pdRelated').innerHTML = products.filter(x => x.cat === p.cat && x.id !== p.id).slice(0, 4).map(r => `<a class="mcard" href="product.html?id=${r.id}"><div class="mcard__img"><img src="${r.image}" alt="${r.title}" loading="lazy"></div><h4 class="mcard__title">${r.title}</h4></a>`).join('');
+  document.querySelectorAll('#productDetailRoot [data-open-modal]').forEach(el => el.addEventListener('click', () => { const m = document.getElementById('inquiryModal'); const msg = document.getElementById('inqMessage'); if (msg) msg.value = 'Interested in: ' + (el.dataset.prefill || '') + '\n'; if (m) { m.classList.add('is-open'); m.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; } }));
   const lang = localStorage.getItem('meishuo_lang') || 'EN';
   if (window.applyLanguage && lang !== 'EN') window.applyLanguage(lang, true);
 });
@@ -174,9 +123,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       <ul class="footer-links">
         <li><a href="about.html">Company history</a></li>
         <li><a href="index.html#news">Company news</a></li>
-        <li><a href="about.html#presence">Completed projects</a></li>
-        <li><a href="about.html#certificates">Documents &amp; certificates</a></li>
-        <li><button type="button" class="footer-link-btn" data-open-modal="dealer">Become a dealer</button></li>
+        <li><a href="dealer.html">Become a MEISHUO dealer</a></li>
+        <li><a href="dealer.html#offices">Representative offices</a></li>
+        <li><a href="account.html">Personal Center</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -242,4 +191,3 @@ document.addEventListener('DOMContentLoaded', async () => {
 <script src="assets/js/main.js"></script>
 </body>
 </html>
-
