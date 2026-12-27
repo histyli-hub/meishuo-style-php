@@ -38,9 +38,9 @@ if (!is_admin_logged_in()):
 </head>
 <body class="login-page">
   <form class="login-card" method="post" action="index.php">
-    <div class="login-brand">
-      <img src="../assets/images/logo-meishuo.png" alt="MEISHUO" style="height:36px;width:auto;object-fit:contain;">
-      <span>内容后台</span>
+    <div class="login-brand" style="background:#171A1D;padding:12px 16px;border-radius:6px;justify-content:center;">
+      <img src="../assets/images/logo-meishuo.png" alt="MEISHUO" style="height:40px;width:auto;object-fit:contain;">
+      <span style="color:#fff;">内容后台</span>
     </div>
     <?php if ($loginError): ?>
       <p class="err-msg"><?= h($loginError) ?></p>
@@ -86,8 +86,8 @@ $csrf      = csrf_token();
 <body>
 <div class="admin-shell">
   <aside class="sidebar">
-    <div class="sidebar-brand" style="background:#fff;border-radius:4px;padding:6px 10px;justify-content:center;">
-      <img src="../assets/images/logo-meishuo.png" alt="<?= h($site['brand']) ?>" style="height:32px;width:auto;object-fit:contain;">
+    <div class="sidebar-brand" style="background:transparent;padding:4px 8px;justify-content:center;">
+      <img src="../assets/images/logo-meishuo.png" alt="<?= h($site['brand']) ?>" style="height:44px;width:auto;object-fit:contain;">
     </div>
     <nav class="sidebar-nav" aria-label="后台导航">
       <button type="button" class="nav-btn is-active" data-tab="site">站点与首屏</button>
