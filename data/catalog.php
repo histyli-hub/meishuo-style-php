@@ -33,7 +33,7 @@ $PRODUCTS = [
         'summary'  => 'Versatile HSI rotors engineered for limestone, asphalt, and reinforced concrete recycling.',
         'capacity' => 'Up to 400 t/h',
         'icon'     => 'impact',
-        'image'    => 'assets/images/jaw-crusher.jpg',
+        'image'    => 'assets/images/impact-crusher.jpg',
     ],
     [
         'id'       => 'mc-series',
@@ -43,7 +43,7 @@ $PRODUCTS = [
         'summary'  => 'Precision secondary and tertiary crushing for hard abrasive rock with automated CSS control.',
         'capacity' => 'Up to 380 t/h',
         'icon'     => 'cone',
-        'image'    => 'assets/images/modular-plant.jpg',
+        'image'    => 'assets/images/cone-crusher.jpg',
     ],
     [
         'id'       => 'vsi-series',
@@ -53,7 +53,7 @@ $PRODUCTS = [
         'summary'  => 'Superior cubical aggregate shaping and manufactured sand production on a mobile chassis.',
         'capacity' => 'Up to 280 t/h',
         'icon'     => 'vsi',
-        'image'    => 'assets/images/jaw-crusher.jpg',
+        'image'    => 'assets/images/vsi-crusher.jpg',
     ],
     [
         'id'       => 'tx-series',
@@ -83,7 +83,7 @@ $PRODUCTS = [
         'summary'  => 'Road-towable crushing stations combining rapid highway relocation with compact site setup.',
         'capacity' => 'Up to 320 t/h',
         'icon'     => 'wheel',
-        'image'    => 'assets/images/jaw-crusher.jpg',
+        'image'    => 'assets/images/wheel-crusher.jpg',
     ],
     [
         'id'       => 'sj-series',
@@ -103,7 +103,7 @@ $PRODUCTS = [
         'summary'  => 'Closed-loop aggregate rinsing, fines recovery, and high-frequency dewatering screens.',
         'capacity' => 'Up to 250 t/h',
         'icon'     => 'washing',
-        'image'    => 'assets/images/modular-plant.jpg',
+        'image'    => 'assets/images/washing-plant.jpg',
     ],
     [
         'id'       => 'dust-series',
@@ -113,7 +113,7 @@ $PRODUCTS = [
         'summary'  => 'Industrial pulse-jet filtration and spray suppression keeping quarry operations compliant.',
         'capacity' => 'Custom airflow',
         'icon'     => 'dust',
-        'image'    => 'assets/images/screening-plant.jpg',
+        'image'    => 'assets/images/dust-extraction.jpg',
     ],
     [
         'id'       => 'special-series',
@@ -123,7 +123,7 @@ $PRODUCTS = [
         'summary'  => 'Tracked stackers, trommels, magnetic separators, diesel generators, and operator control cabins.',
         'capacity' => 'Full plant range',
         'icon'     => 'conveyor',
-        'image'    => 'assets/images/screening-plant.jpg',
+        'image'    => 'assets/images/conveyor-stacker.jpg',
     ],
 ];
 
