@@ -7,7 +7,7 @@
     "hero_title": "Meishuo crushing and screening plants",
     "hero_copy": "INNOVATIVE CRUSHING AND SCREENING TECHNOLOGIES",
     "hero_cta": "Get a quote",
-    "hero_image": "assets/images/site/hero/hero-image-259.webp",
+    "hero_image": "assets/images/site/hero/hero-quarry.webp",
     "intro_heading": "Welcome to the world of MEISHUO",
     "intro_sub": "Manufacturer of professional crushing and screening equipment",
     "intro_text": "MEISHUO specializes in the manufacture of crushing and screening complexes, following the philosophy of \"Innovation, intelligence, efficiency and leadership\". Our headquarters, founded in 2008, covers a production area of 80,000 square meters. Our range includes eight series with more than 30 patented technologies for the production of non-metallic materials, the mining industry and construction waste processing.",
@@ -376,19 +376,19 @@
       "date": "25 Dec 2026",
       "title": "Thank you for being with us! MEISHUO wishes customers and partners a Merry Christmas and a Happy New Year",
       "excerpt": "",
-      "image": "assets/images/site/news/news-01-midas-minerals-warm-holiday-greeting-2026-en-card-76.jpg"
+      "image": "assets/images/site/news/news-01-overview.jpg"
     },
     {
       "date": "18 Dec 2026",
       "title": "MEISHUO SS3618 Rinser — professional material sorting with washing",
       "excerpt": "",
-      "image": "assets/images/site/news/news-02-ms3618rinser-768x432.jpg"
+      "image": "assets/images/site/news/news-02-washing.jpg"
     },
     {
       "date": "10 Dec 2026",
       "title": "MEISHUO TX4 — one machine, one control panel, one operator. Crushing without rehandling.",
       "excerpt": "",
-      "image": "assets/images/site/news/news-03-1000001287-768x410.jpg"
+      "image": "assets/images/site/news/news-03-impact.jpg"
     },
     {
       "date": "02 Dec 2026",
@@ -437,8 +437,8 @@
   ],
   "trusted_photos": [
     "assets/images/site/trusted/t-01-1_rezultat.webp",
-    "assets/images/site/trusted/t-02-uchebnyj-klass-1.webp",
-    "assets/images/site/trusted/t-03-servis2_rezultat.webp"
+    "assets/images/site/trusted/t-02-plant.jpg",
+    "assets/images/site/trusted/t-03-service.jpg"
   ],
   "clients": [
     "assets/images/site/clients/c-01-slide1_shape00_6c4a572a.jpg",
@@ -500,7 +500,7 @@
   "icon_bg": "assets/images/site/hero/badge-fon-osnovnoj.png",
   "product_details": {
     "crawler-01": {
-      "banner": "assets/images/site/mj/banner-x-1-1536x472.webp",
+      "banner": "assets/images/site/mj/banner-mj.webp",
       "title_en": "Tracked jaw crushers, MJ series",
       "title_zh": "MJ 系列履带式颚式破碎机",
       "intro_en": "The MJ series tracked crushing plants feature high-performance jaw crushers for efficient primary crushing of hard rock including granite, basalt, and diabase, as well as construction demolition waste (reinforced concrete, concrete, bricks) and metallurgical slag. E-series models include a vibrating grizzly feeder to pre-screen fines discharged via a side conveyor, while RE models add a detachable single-deck hanging screen and return conveyor.",

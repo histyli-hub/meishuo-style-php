@@ -57,7 +57,7 @@ require __DIR__ . '/includes/header.php';
         <h3 class="cat-group__title"><?= e($group['label']) ?></h3>
 
         <?php if ($slug === 'crawler' && $cnt === 10): ?>
-          <!-- Exact 4 + 2 + 4 row rhythm matching midas-minerals.com -->
+          <!-- 4 + 2 + 4 row rhythm -->
           <div class="prod-row prod-row--4">
             <?php foreach (array_slice($items, 0, 4) as $item): ?>
               <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">

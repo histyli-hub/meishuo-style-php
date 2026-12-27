@@ -18,7 +18,7 @@ $activeNav = $activeNav ?? 'home';
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<!-- Exact 2-tier Header (.mhd) matching midas-minerals.com -->
+<!-- 2-tier Industrial Header (.mhd) -->
 <header class="mhd" id="siteHeader">
   <!-- Tier 1: Solid Black Bar (#0b0b0b) -->
   <div class="mhd__inner">

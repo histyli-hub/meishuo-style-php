@@ -11,7 +11,7 @@ foreach ($PRODUCTS as $p) {
     }
 }
 if (!$product) {
-    $product = $PRODUCTS[0] ?? ['id' => 'crawler-01', 'cat' => 'crawler', 'title' => 'Tracked jaw crushers, MJ series', 'image' => 'assets/images/site/hero/hero-image-259.webp'];
+    $product = $PRODUCTS[0] ?? ['id' => 'crawler-01', 'cat' => 'crawler', 'title' => 'Tracked jaw crushers, MJ series', 'image' => 'assets/images/site/hero/hero-quarry.webp'];
 }
 
 $detailsAll = $CMS['product_details'] ?? [];
