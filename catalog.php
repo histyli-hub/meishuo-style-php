@@ -4,6 +4,7 @@ require_once __DIR__ . '/data/catalog.php';
 require_once __DIR__ . '/includes/icons.php';
 
 $selectedCat = $_GET['cat'] ?? 'all';
+$searchQuery = trim((string)($_GET['q'] ?? ''));
 if (!array_key_exists($selectedCat, $CATEGORIES)) {
     $selectedCat = 'all';
 }
@@ -15,14 +16,14 @@ require __DIR__ . '/includes/header.php';
 ?>
 
 <section class="page-banner">
-  <div class="container">
+  <div class="site-container">
     <h1 class="page-title">Equipment catalogue</h1>
     <p class="page-subtitle">Browse mobile crawler units, wheeled crushing stations, modular plants, washing lines, and support systems.</p>
   </div>
 </section>
 
 <section class="section section-light">
-  <div class="container">
+  <div class="site-container">
     <div class="filter-tabs" role="tablist" aria-label="Equipment categories">
       <?php foreach ($CATEGORIES as $slug => $label): ?>
         <button
@@ -37,20 +38,22 @@ require __DIR__ . '/includes/header.php';
 
     <div class="product-grid" id="productGrid">
       <?php foreach ($PRODUCTS as $item): ?>
-        <?php $hidden = ($selectedCat !== 'all' && $item['cat'] !== $selectedCat); ?>
+        <?php
+          $matchCat = ($selectedCat === 'all' || $item['cat'] === $selectedCat);
+          $matchQ   = ($searchQuery === '' || stripos($item['title'] . ' ' . $item['cat'], $searchQuery) !== false);
+          $hidden   = !($matchCat && $matchQ);
+        ?>
         <article class="product-card" data-category="<?= e($item['cat']) ?>"<?= $hidden ? ' hidden' : '' ?>>
           <div class="product-media">
-            <img src="<?= e($item['image']) ?>" alt="<?= e($item['series'] . ' ' . $item['title']) ?>" loading="lazy">
+            <img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy">
           </div>
           <div class="product-body">
-            <p class="product-meta"><?= e($item['series']) ?> &middot; <?= e($item['capacity']) ?></p>
             <h2 class="product-title"><?= e($item['title']) ?></h2>
-            <p class="product-summary"><?= e($item['summary']) ?></p>
             <button
               type="button"
               class="product-action"
               data-open-modal="quote"
-              data-prefill="<?= e($item['series'] . ' - ' . $item['title']) ?>"
+              data-prefill="<?= e($item['title']) ?>"
             >Request specs &amp; quote &rarr;</button>
           </div>
         </article>

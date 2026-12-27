@@ -108,18 +108,16 @@ function is_admin_logged_in(): bool {
 function list_project_images(): array {
     $base = dirname(__DIR__) . '/assets/images';
     $out = [];
-    if (is_dir($base)) {
-        foreach (glob($base . '/*.{jpg,jpeg,png,webp}', GLOB_BRACE) ?: [] as $f) {
-            $out[] = 'assets/images/' . basename($f);
-        }
-    }
-    if (is_dir(UPLOAD_DIR)) {
-        foreach (glob(UPLOAD_DIR . '/*.{jpg,jpeg,png,webp}', GLOB_BRACE) ?: [] as $f) {
-            $out[] = 'assets/images/uploads/' . basename($f);
+    foreach ([$base, $base . '/site/hero', $base . '/site/products', $base . '/site/news', UPLOAD_DIR] as $dir) {
+        if (is_dir($dir)) {
+            foreach (glob($dir . '/*.{jpg,jpeg,png,webp}', GLOB_BRACE) ?: [] as $f) {
+                $rel = str_replace('\\', '/', substr($f, strlen(dirname(__DIR__)) + 1));
+                $out[] = $rel;
+            }
         }
     }
     sort($out);
-    return $out;
+    return array_values(array_unique($out));
 }
 
 function default_content(): array {
@@ -156,15 +154,21 @@ function default_content(): array {
         ],
         'categories' => [
             'all'     => 'All equipment',
-            'crawler' => 'Crawler-mounted mobile',
-            'wheeled' => 'Wheel-mounted mobile',
-            'modular' => 'Modular plants',
+            'crawler' => 'Mobile crushing and screening plants on crawler chassis',
+            'wheeled' => 'Mobile crushing and screening plants on a wheeled chassis',
+            'modular' => 'Modular crushing and screening plants',
             'washing' => 'Washing equipment',
-            'dust'    => 'Dust extraction',
+            'dust'    => 'Dust extraction equipment',
             'special' => 'Special equipment',
         ],
         'products' => [],
         'news'     => [],
         'strengths'=> [],
+        'stats'    => [],
+        'trusted_photos' => [],
+        'clients'  => [],
+        'partners' => [],
+        'rect_bg'  => 'assets/images/site/hero/bg-rectangle-29.webp',
+        'icon_bg'  => 'assets/images/site/hero/badge-fon-osnovnoj.png',
     ];
 }

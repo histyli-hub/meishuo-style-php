@@ -4,179 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Catalogue | MEISHUO</title>
-  <meta name="description" content="Manufacturer of professional mobile and modular crushing, screening, washing, and conveying plants for mining, aggregates, and recycling.">
+  <meta name="description" content="MEISHUO specializes in the manufacture of crushing and screening complexes, mobile jaw, impact, cone crushers, screens, washing and dust extraction equipment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div class="topbar">
-  <div class="container topbar-inner">
-    <div class="topbar-info">
-      <a href="tel:+8637155597999">+86 371 55597999</a>
-      <span class="topbar-sep" aria-hidden="true">|</span>
-      <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+<header class="mhd" id="siteHeader">
+  <div class="mhd__inner">
+    <div class="mhd__brand">
+      <a class="mhd__logo" href="index.html" aria-label="MEISHUO Home"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="mhd__tagline">PROFESSIONAL MANUFACTURER OF CRUSHING AND SCREENING EQUIPMENT</p>
     </div>
-    <div class="topbar-right">
-      <div class="lang-switch">
-        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
-          <span id="currentLang">EN</span>
-          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        </button>
-        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+    <div class="mhd__actions">
+      <form class="mhd__search" action="catalog.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search equipment..." aria-label="Search equipment">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg></button>
+      </form>
+      <button class="mhd__cta" type="button" data-open-modal="quote">Get a quote</button>
+      <button class="mhd__burger" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mhd__nav" id="mainNav" aria-label="Primary navigation">
+    <div class="mhd__nav-inner">
+      <ul class="mhd__menu">
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html">Home</a></div></li>
+        <li class="mhd__item has-sub is-active">
+          <div class="mhd__row"><a class="mhd__link" href="catalog.html">Catalogue <svg class="mhd__caret-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></a></div>
+          <div class="mhd__sub">
+            <a class="mhd__sublink" href="catalog.html?cat=crawler">Crawler-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=wheeled">Wheel-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=modular">Modular plants</a>
+            <a class="mhd__sublink" href="catalog.html?cat=washing">Washing equipment</a>
+            <a class="mhd__sublink" href="catalog.html?cat=dust">Dust extraction</a>
+            <a class="mhd__sublink" href="catalog.html?cat=special">Special equipment</a>
+          </div>
+        </li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#strengths">Solutions</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#news">News</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html">About</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html#contacts">Contacts</a></div></li>
+      </ul>
+      <div class="mhd__nav-lang">
+        <div class="lang-switch">
+          <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+            <span id="currentLang">EN</span>
+            <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-<header class="site-header" id="siteHeader">
-  <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="MEISHUO Home">
-      <img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO">
-    </a>
-    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
-      <ul class="nav-list">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item has-dropdown is-active">
-          <a class="nav-link" href="catalog.html">Catalogue
-            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-          </a>
-          <ul class="dropdown-menu">
-            <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
-            <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
-            <li><a href="catalog.html?cat=modular">Modular plants</a></li>
-            <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
-            <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
-            <li><a href="catalog.html?cat=special">Special equipment</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a class="nav-link" href="index.html#strengths">Solutions</a></li>
-        <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html#contacts">Contacts</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
-      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </div>
+  </nav>
 </header>
+<div class="mhd-spacer" aria-hidden="true"></div>
 <main>
-<section class="page-banner"><div class="container"><h1 class="page-title">Equipment catalogue</h1><p class="page-subtitle">Browse mobile crawler units, wheeled crushing stations, modular plants, washing lines, and support systems.</p></div></section>
-<section class="section section-light-alt"><div class="container"><div class="filter-tabs" role="tablist" aria-label="Equipment categories"><button type="button" role="tab" class="filter-tab is-active" aria-selected="true" data-filter="all">All equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="crawler">Crawler-mounted mobile</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="wheeled">Wheel-mounted mobile</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="modular">Modular plants</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="washing">Washing equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="dust">Dust extraction</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="special">Special equipment</button></div><div class="product-grid" id="productGrid"><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/jaw-crusher.jpg" alt="MJ Series Tracked jaw crushers" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MJ Series &middot; Up to 450 t/h</p>
-    <h2 class="product-title">Tracked jaw crushers</h2>
-    <p class="product-summary">High-throughput primary crushing on heavy-duty crawler tracks for quarries and demolition recycling.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MJ Series - Tracked jaw crushers">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/impact-crusher.jpg" alt="MI Series Tracked impact crushers" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MI Series &middot; Up to 400 t/h</p>
-    <h2 class="product-title">Tracked impact crushers</h2>
-    <p class="product-summary">Versatile HSI rotors engineered for limestone, asphalt, and reinforced concrete recycling.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MI Series - Tracked impact crushers">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/cone-crusher.jpg" alt="MC Series Tracked cone crushers" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MC Series &middot; Up to 380 t/h</p>
-    <h2 class="product-title">Tracked cone crushers</h2>
-    <p class="product-summary">Precision secondary and tertiary crushing for hard abrasive rock with automated CSS control.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MC Series - Tracked cone crushers">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/vsi-crusher.jpg" alt="MV Series Tracked VSI cubizer crushers" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MV Series &middot; Up to 280 t/h</p>
-    <h2 class="product-title">Tracked VSI cubizer crushers</h2>
-    <p class="product-summary">Superior cubical aggregate shaping and manufactured sand production on a mobile chassis.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MV Series - Tracked VSI cubizer crushers">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/hero-quarry.jpg" alt="TX Series Crushing and screening complexes" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">TX Series &middot; Up to 350 t/h</p>
-    <h2 class="product-title">Crushing and screening complexes</h2>
-    <p class="product-summary">Integrated single-machine plant enabling crushing and sizing without intermediate rehandling.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="TX Series - Crushing and screening complexes">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="crawler">
-  <div class="product-media"><img src="assets/images/screening-plant.jpg" alt="MS / MSZ Series Tracked scalping and inclined screens" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MS / MSZ Series &middot; Up to 600 t/h</p>
-    <h2 class="product-title">Tracked scalping and inclined screens</h2>
-    <p class="product-summary">Multi-deck screening units built for high-volume separation of aggregates, ore, and soil.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MS / MSZ Series - Tracked scalping and inclined screens">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="wheeled">
-  <div class="product-media"><img src="assets/images/wheel-crusher.jpg" alt="CJ Series Wheel-mounted jaw crushing plants" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">CJ Series &middot; Up to 320 t/h</p>
-    <h2 class="product-title">Wheel-mounted jaw crushing plants</h2>
-    <p class="product-summary">Road-towable crushing stations combining rapid highway relocation with compact site setup.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="CJ Series - Wheel-mounted jaw crushing plants">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="modular">
-  <div class="product-media"><img src="assets/images/modular-plant.jpg" alt="SJ / SC / SI Series Modular crushing plants" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">SJ / SC / SI Series &middot; 150 to 500 t/h</p>
-    <h2 class="product-title">Modular crushing plants</h2>
-    <p class="product-summary">Skid-mounted jaw, impact, and cone stations designed for fast foundation-free assembly.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="SJ / SC / SI Series - Modular crushing plants">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="washing">
-  <div class="product-media"><img src="assets/images/washing-plant.jpg" alt="LDT / SSF Series Washing and dewatering plants" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">LDT / SSF Series &middot; Up to 250 t/h</p>
-    <h2 class="product-title">Washing and dewatering plants</h2>
-    <p class="product-summary">Closed-loop aggregate rinsing, fines recovery, and high-frequency dewatering screens.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="LDT / SSF Series - Washing and dewatering plants">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="dust">
-  <div class="product-media"><img src="assets/images/dust-extraction.jpg" alt="DX Series Dust extraction systems" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">DX Series &middot; Custom airflow</p>
-    <h2 class="product-title">Dust extraction systems</h2>
-    <p class="product-summary">Industrial pulse-jet filtration and spray suppression keeping quarry operations compliant.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="DX Series - Dust extraction systems">Request specs &amp; quote &rarr;</button>
-  </div>
-</article><article class="product-card" data-category="special">
-  <div class="product-media"><img src="assets/images/conveyor-stacker.jpg" alt="MBC / MHF Series Conveyors, feeders, and cabins" loading="lazy"></div>
-  <div class="product-body">
-    <p class="product-meta">MBC / MHF Series &middot; Full plant range</p>
-    <h2 class="product-title">Conveyors, feeders, and cabins</h2>
-    <p class="product-summary">Tracked stackers, trommels, magnetic separators, diesel generators, and operator control cabins.</p>
-    <button type="button" class="product-action" data-open-modal="quote" data-prefill="MBC / MHF Series - Conveyors, feeders, and cabins">Request specs &amp; quote &rarr;</button>
-  </div>
-</article></div></div></section>
-<section class="cta-band"><div class="container cta-band-inner"><div><h2 class="cta-title">Need a custom plant configuration?</h2><p class="cta-copy">Our engineers prepare flow-sheet diagrams and capacity calculations based on your rock hardness and gradation goals.</p></div><button class="btn btn-dark btn-lg" type="button" data-open-modal="quote">Consult an engineer</button></div></section>
-<script>document.addEventListener('DOMContentLoaded', () => { const c = new URLSearchParams(location.search).get('cat'); if (!c) return; const t = document.querySelector(`.filter-tab[data-filter="${c}"]`); if (t) t.click(); });</script>
+<section class="page-banner"><div class="site-container"><h1 class="page-title">Equipment catalogue</h1><p class="page-subtitle">Browse mobile crawler units, wheeled crushing stations, modular plants, washing lines, and support systems.</p></div></section>
+<section class="section section-light"><div class="site-container"><div class="filter-tabs" role="tablist" aria-label="Equipment categories"><button type="button" role="tab" class="filter-tab is-active" aria-selected="true" data-filter="all">All equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="crawler">Mobile crushing and screening plants on crawler chassis</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="wheeled">Mobile crushing and screening plants on a wheeled chassis</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="modular">Modular crushing and screening plants</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="washing">Washing equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="dust">Dust extraction equipment</button><button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="special">Special equipment</button></div><div class="product-grid" id="productGrid"><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-01-img_20210908_113114x-1.webp" alt="Tracked jaw crushers, MJ series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Tracked jaw crushers, MJ series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Tracked jaw crushers, MJ series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-02-ozvi8670x1-1.webp" alt="MI series tracked impact crushers" loading="lazy"></div><div class="product-body"><h2 class="product-title">MI series tracked impact crushers</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MI series tracked impact crushers">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-03-glav-converted.webp" alt="MC series crawler-mounted cone crushers" loading="lazy"></div><div class="product-body"><h2 class="product-title">MC series crawler-mounted cone crushers</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MC series crawler-mounted cone crushers">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-04-123.webp" alt="Tracked VSI cubizer crusher" loading="lazy"></div><div class="product-body"><h2 class="product-title">Tracked VSI cubizer crusher</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Tracked VSI cubizer crusher">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-05-112.webp" alt="TX series tracked crushing and screening complexes" loading="lazy"></div><div class="product-body"><h2 class="product-title">TX series tracked crushing and screening complexes</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="TX series tracked crushing and screening complexes">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-06-frame-568-converted.webp" alt="MBC and MHF series tracked conveyors" loading="lazy"></div><div class="product-body"><h2 class="product-title">MBC and MHF series tracked conveyors</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MBC and MHF series tracked conveyors">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-07-4323.webp" alt="MSZ series crawler-mounted scalping screens" loading="lazy"></div><div class="product-body"><h2 class="product-title">MSZ series crawler-mounted scalping screens</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MSZ series crawler-mounted scalping screens">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-08-53443.webp" alt="MDS series crawler-mounted inclined screens" loading="lazy"></div><div class="product-body"><h2 class="product-title">MDS series crawler-mounted inclined screens</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MDS series crawler-mounted inclined screens">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-09-plashka-dlja-glav-stra.webp" alt="MS series tracked inclined screening plants" loading="lazy"></div><div class="product-body"><h2 class="product-title">MS series tracked inclined screening plants</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MS series tracked inclined screening plants">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="crawler"><div class="product-media"><img src="assets/images/site/products/crawler-10-image_20260806104816_75_5-1.webp" alt="MSH series tracked horizontal screens" loading="lazy"></div><div class="product-body"><h2 class="product-title">MSH series tracked horizontal screens</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="MSH series tracked horizontal screens">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="wheeled"><div class="product-media"><img src="assets/images/site/products/wheeled-01-123.webp" alt="Wheeled jaw crushers of the CJ series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Wheeled jaw crushers of the CJ series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Wheeled jaw crushers of the CJ series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-01-shhekovye-sj.png" alt="SJ series modular jaw crushing plants" loading="lazy"></div><div class="product-body"><h2 class="product-title">SJ series modular jaw crushing plants</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="SJ series modular jaw crushing plants">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-02-drobilka.webp" alt="Modular impact (HSI) crushing plants of the SI series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular impact (HSI) crushing plants of the SI series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular impact (HSI) crushing plants of the SI series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-03-frame-568-converted-1.webp" alt="Modular cone crushing plants of the SC series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular cone crushing plants of the SC series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular cone crushing plants of the SC series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-04-frame-635.webp" alt="Modular impact (VSI) crushing plants of the SV series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular impact (VSI) crushing plants of the SV series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular impact (VSI) crushing plants of the SV series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-05-plashka-converted.webp" alt="Modular inclined screening plants, SS series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular inclined screening plants, SS series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular inclined screening plants, SS series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-06-dlja-glavnoj-stranicy.webp" alt="Modular inclined screening plants of the SSZ series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular inclined screening plants of the SSZ series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular inclined screening plants of the SSZ series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="modular"><div class="product-media"><img src="assets/images/site/products/modular-07-sortirovoch-ssh-1.webp" alt="Modular horizontal screening plants of the SSH series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular horizontal screening plants of the SSH series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular horizontal screening plants of the SSH series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-01-ukfd-cnh.webp" alt="LDT series crawler-mounted washing equipment" loading="lazy"></div><div class="product-body"><h2 class="product-title">LDT series crawler-mounted washing equipment</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="LDT series crawler-mounted washing equipment">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-02-image-3465699.webp" alt="High-frequency dewatering screens" loading="lazy"></div><div class="product-body"><h2 class="product-title">High-frequency dewatering screens</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="High-frequency dewatering screens">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-03-mojka-na-glav-str.webp" alt="Washing equipment" loading="lazy"></div><div class="product-body"><h2 class="product-title">Washing equipment</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Washing equipment">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-04-image-317-converted.webp" alt="Crushed stone washing plants" loading="lazy"></div><div class="product-body"><h2 class="product-title">Crushed stone washing plants</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Crushed stone washing plants">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-05-image-3465695.webp" alt="Modular SSF series plants for screening and washing of crushed stone" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular SSF series plants for screening and washing of crushed stone</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular SSF series plants for screening and washing of crushed stone">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="washing"><div class="product-media"><img src="assets/images/site/products/washing-06-image-3465698.webp" alt="Modular plants for screening and washing of crushed stone, SS series" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular plants for screening and washing of crushed stone, SS series</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular plants for screening and washing of crushed stone, SS series">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="dust"><div class="product-media"><img src="assets/images/site/products/dust-01-plashka-2.webp" alt="Dust extraction systems" loading="lazy"></div><div class="product-body"><h2 class="product-title">Dust extraction systems</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Dust extraction systems">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-01-frame-502.webp" alt="Trommels" loading="lazy"></div><div class="product-body"><h2 class="product-title">Trommels</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Trommels">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-02-image-244.png" alt="Conveyors" loading="lazy"></div><div class="product-body"><h2 class="product-title">Conveyors</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Conveyors">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-03-magn-separ-2.webp" alt="Magnetic separators" loading="lazy"></div><div class="product-body"><h2 class="product-title">Magnetic separators</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Magnetic separators">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-04-image-4-1-1-converted.webp" alt="Modular belt feeders" loading="lazy"></div><div class="product-body"><h2 class="product-title">Modular belt feeders</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Modular belt feeders">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-05-generator-1536x864.webp" alt="Diesel generators" loading="lazy"></div><div class="product-body"><h2 class="product-title">Diesel generators</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Diesel generators">Request specs &amp; quote &rarr;</button></div></article><article class="product-card" data-category="special"><div class="product-media"><img src="assets/images/site/products/special-06-kabina-novaja.webp" alt="Control cabins" loading="lazy"></div><div class="product-body"><h2 class="product-title">Control cabins</h2><button type="button" class="product-action" data-open-modal="quote" data-prefill="Control cabins">Request specs &amp; quote &rarr;</button></div></article></div></div></section>
+<section class="cta-band"><div class="site-container cta-band-inner"><div><h2 class="cta-title">Need a custom plant configuration?</h2><p class="cta-copy">Our engineers prepare flow-sheet diagrams and capacity calculations based on your rock hardness and gradation goals.</p></div><button class="btn btn-dark" type="button" data-open-modal="quote">Consult an engineer</button></div></section>
+<script>document.addEventListener('DOMContentLoaded', () => { const sp = new URLSearchParams(location.search); const c = sp.get('cat'); const q = (sp.get('q') || '').trim().toLowerCase(); if (c) { const t = document.querySelector(`.filter-tab[data-filter="${c}"]`); if (t) t.click(); } if (q) { document.querySelectorAll('#productGrid .product-card').forEach(el => { el.hidden = !el.textContent.toLowerCase().includes(q); }); } });</script>
 </main>
 <footer class="site-footer">
-  <div class="container footer-grid">
+  <div class="site-container footer-grid">
     <div class="footer-col footer-brand-col">
-      <a class="brand brand-footer" href="index.html"><img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
-      <p class="footer-desc">MEISHUO Engineering Machinery and Equipment Co. Ltd</p>
-      <address class="footer-address">No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
-      <div class="footer-contacts">
-        <a href="tel:+8637155597999">+86 371 55597999</a>
-        <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h3 class="footer-heading">Equipment</h3>
-      <ul class="footer-links">
-        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
-        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
-        <li><a href="catalog.html?cat=modular">Modular plants</a></li>
-        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
-        <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
-        <li><a href="catalog.html?cat=special">Special equipment</a></li>
-      </ul>
+      <a class="footer-logo" href="index.html"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="footer-label">Head office:</p>
+      <address class="footer-address">MEISHUO Engineering Machinery and Equipment Co. Ltd, No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
+      <p class="footer-label">Phone in China:</p>
+      <a class="footer-val" href="tel:+8637155597999">+86 371 55597999</a>
+      <p class="footer-label">Email:</p>
+      <a class="footer-val" href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+      <button type="button" class="mhd__cta footer-cta" data-open-modal="quote">CONTACT US</button>
     </div>
     <div class="footer-col">
       <h3 class="footer-heading">Company</h3>
@@ -198,10 +97,21 @@
         <li><button type="button" class="footer-link-btn" data-open-modal="callback">Request a callback</button></li>
       </ul>
     </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Catalogue</h3>
+      <ul class="footer-links">
+        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=modular">Modular crushing and screening equipment</a></li>
+        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
+        <li><a href="catalog.html?cat=dust">Dust extraction equipment</a></li>
+        <li><a href="catalog.html?cat=special">Special equipment</a></li>
+      </ul>
+    </div>
   </div>
   <div class="footer-bottom">
-    <div class="container footer-bottom-inner">
-      <p class="copyright">&copy; 2026 MEISHUO. All rights reserved. (Static preview &mdash; PHP source in repo root)</p>
+    <div class="site-container footer-bottom-inner">
+      <p class="copyright">&copy; 2026 MEISHUO. All rights reserved.</p>
       <ul class="policy-list">
         <li><a href="about.html#contacts">Privacy policy</a></li>
         <li><a href="about.html#contacts">Cookie policy</a></li>
@@ -225,15 +135,15 @@
         <div class="form-group"><label for="inqEmail">Business email</label><input id="inqEmail" name="email" type="email" placeholder="name@company.com"></div>
       </div>
       <div class="form-group"><label for="inqMessage">Project details</label><textarea id="inqMessage" name="message" rows="3" placeholder="Equipment series, rock type, required t/h capacity, destination country"></textarea></div>
-      <button class="btn btn-primary btn-block" type="submit" id="inquirySubmit">Send request</button>
+      <button class="mhd__cta btn-block" type="submit" id="inquirySubmit">Send request</button>
       <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
     </form>
   </div>
 </div>
 <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie consent" hidden>
-  <div class="container cookie-inner">
+  <div class="site-container cookie-inner">
     <p>We use essential cookies to keep this site reliable and remember your language preference.</p>
-    <button class="btn btn-primary btn-sm" type="button" id="cookieAccept">Accept</button>
+    <button class="mhd__cta btn-sm" type="button" id="cookieAccept">Accept</button>
   </div>
 </div>
 <script src="assets/js/i18n.js"></script>

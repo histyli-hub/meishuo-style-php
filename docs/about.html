@@ -4,99 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About & Contacts | MEISHUO</title>
-  <meta name="description" content="Manufacturer of professional mobile and modular crushing, screening, washing, and conveying plants for mining, aggregates, and recycling.">
+  <meta name="description" content="MEISHUO specializes in the manufacture of crushing and screening complexes, mobile jaw, impact, cone crushers, screens, washing and dust extraction equipment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div class="topbar">
-  <div class="container topbar-inner">
-    <div class="topbar-info">
-      <a href="tel:+8637155597999">+86 371 55597999</a>
-      <span class="topbar-sep" aria-hidden="true">|</span>
-      <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+<header class="mhd" id="siteHeader">
+  <div class="mhd__inner">
+    <div class="mhd__brand">
+      <a class="mhd__logo" href="index.html" aria-label="MEISHUO Home"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="mhd__tagline">PROFESSIONAL MANUFACTURER OF CRUSHING AND SCREENING EQUIPMENT</p>
     </div>
-    <div class="topbar-right">
-      <div class="lang-switch">
-        <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
-          <span id="currentLang">EN</span>
-          <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        </button>
-        <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+    <div class="mhd__actions">
+      <form class="mhd__search" action="catalog.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search equipment..." aria-label="Search equipment">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg></button>
+      </form>
+      <button class="mhd__cta" type="button" data-open-modal="quote">Get a quote</button>
+      <button class="mhd__burger" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mhd__nav" id="mainNav" aria-label="Primary navigation">
+    <div class="mhd__nav-inner">
+      <ul class="mhd__menu">
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html">Home</a></div></li>
+        <li class="mhd__item has-sub">
+          <div class="mhd__row"><a class="mhd__link" href="catalog.html">Catalogue <svg class="mhd__caret-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></a></div>
+          <div class="mhd__sub">
+            <a class="mhd__sublink" href="catalog.html?cat=crawler">Crawler-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=wheeled">Wheel-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=modular">Modular plants</a>
+            <a class="mhd__sublink" href="catalog.html?cat=washing">Washing equipment</a>
+            <a class="mhd__sublink" href="catalog.html?cat=dust">Dust extraction</a>
+            <a class="mhd__sublink" href="catalog.html?cat=special">Special equipment</a>
+          </div>
+        </li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#strengths">Solutions</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#news">News</a></div></li>
+        <li class="mhd__item is-active"><div class="mhd__row"><a class="mhd__link" href="about.html">About</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html#contacts">Contacts</a></div></li>
+      </ul>
+      <div class="mhd__nav-lang">
+        <div class="lang-switch">
+          <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+            <span id="currentLang">EN</span>
+            <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-<header class="site-header" id="siteHeader">
-  <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="MEISHUO Home">
-      <img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO">
-    </a>
-    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
-      <ul class="nav-list">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item has-dropdown">
-          <a class="nav-link" href="catalog.html">Catalogue
-            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-          </a>
-          <ul class="dropdown-menu">
-            <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
-            <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
-            <li><a href="catalog.html?cat=modular">Modular plants</a></li>
-            <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
-            <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
-            <li><a href="catalog.html?cat=special">Special equipment</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a class="nav-link" href="index.html#strengths">Solutions</a></li>
-        <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
-        <li class="nav-item is-active"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html#contacts">Contacts</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <button class="btn btn-primary btn-header" type="button" data-open-modal="quote">Get a quote</button>
-      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </div>
+  </nav>
 </header>
+<div class="mhd-spacer" aria-hidden="true"></div>
 <main>
-<section class="page-banner"><div class="container"><h1 class="page-title">About MEISHUO</h1><p class="page-subtitle">MEISHUO Engineering Machinery and Equipment Co. Ltd designs and builds industrial crushing, screening, and washing plants.</p></div></section>
-<section class="section section-white" id="presence"><div class="container split-grid"><div><h2 class="section-title">Manufacturing built for demanding quarries</h2><p class="body-text">Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.</p><p class="body-text">We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.</p></div><div class="info-panel" id="certificates"><h3 class="panel-heading">Documentation and compliance</h3><ul class="clean-list"><li>Factory acceptance inspection reports</li>
-<li>Operator, safety, and maintenance manuals</li>
-<li>Electrical and hydraulic schematic packages</li>
-<li>Spare parts catalogues with serial tracking</li></ul></div></div></section>
-<section class="section section-light-alt" id="service"><div class="container"><h2 class="section-title">Lifecycle service and support</h2><div class="strengths-grid"><div class="strength-card"><h3 class="strength-title">Manufacturing and quality control</h3><p class="strength-text">End-to-end steel fabrication, machining, assembly, and load testing inside our Jiaozuo production base.</p></div>
-<div class="strength-card"><h3 class="strength-title">Crushing and screening expertise</h3><p class="strength-text">Process engineers match jaw, impact, cone, and screen configurations directly to your rock profile and output targets.</p></div>
-<div class="strength-card"><h3 class="strength-title">Service and spare parts</h3><p class="strength-text">Regional stock of genuine wear liners, belts, bearings, and hydraulic components backed by rapid dispatch.</p></div>
-<div class="strength-card"><h3 class="strength-title">Presence in four countries</h3><p class="strength-text">Sales, commissioning, and dealer support hubs spanning key mining and infrastructure corridors.</p></div>
-<div class="strength-card"><h3 class="strength-title">Documents and certificates</h3><p class="strength-text">Complete technical manuals, compliance certificates, and factory inspection documentation with every delivery.</p></div>
-<div class="strength-card"><h3 class="strength-title">Training and commissioning</h3><p class="strength-text">On-site start-up, operator instruction, and preventive maintenance handover so plants reach rated capacity fast.</p></div></div></div></section>
-<section class="section section-white" id="contacts"><div class="container split-grid"><div><h2 class="section-title">Contact us</h2><p class="body-text">Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p><dl class="contact-dl"><dt>Head office</dt><dd>No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</dd><dt>Phone (China)</dt><dd><a href="tel:+8637155597999">+86 371 55597999</a></dd><dt>Email</dt><dd><a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a></dd></dl></div><div class="info-panel"><h3 class="panel-heading">Send a direct inquiry</h3><form class="inquiry-form inline-inquiry" novalidate><input type="hidden" name="type" value="quote"><input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off"><div class="form-group"><label for="pageName">Full name</label><input id="pageName" name="name" type="text" placeholder="Your name" required></div><div class="form-group"><label for="pagePhone">Phone / WhatsApp</label><input id="pagePhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div><div class="form-group"><label for="pageMessage">Requirements</label><textarea id="pageMessage" name="message" rows="3" placeholder="Tell us about your project"></textarea></div><button class="btn btn-primary btn-block" type="submit">Submit inquiry</button><p class="form-feedback" role="status" aria-live="polite"></p></form></div></div></section>
+<section class="page-banner"><div class="site-container"><h1 class="page-title">About MEISHUO</h1><p class="page-subtitle">MEISHUO Engineering Machinery and Equipment Co. Ltd designs and builds industrial crushing, screening, and washing plants.</p></div></section>
+<section class="section section-white" id="presence"><div class="site-container split-grid"><div><h2 class="range-sec__title">Manufacturing built for demanding quarries</h2><p>MEISHUO specializes in the manufacture of crushing and screening complexes, following the philosophy of "Innovation, intelligence, efficiency and leadership". Founded in 2008, our headquarters covers a production area of 80,000 square meters.</p><p>Our range includes eight series with more than 30 patented technologies for the production of non-metallic materials, the mining industry and construction waste processing.</p></div><div class="info-panel" id="certificates"><h3>Documentation and compliance</h3><ul class="clean-list"><li>Factory acceptance inspection reports</li><li>Operator, safety, and maintenance manuals</li><li>Electrical and hydraulic schematic packages</li><li>Spare parts catalogues with serial tracking</li></ul></div></div></section>
+<section class="section section-light" id="service"><div class="site-container"><h2 class="range-sec__title">Lifecycle service and support</h2><div class="mtrust__grid"><article class="mtrust__card"><h3>Manufacturing and quality control</h3><p>MEISHUO manufacturing and control of key equipment components.</p></article><article class="mtrust__card"><h3>Crushing and screening expertise</h3><p>Solutions for mining, construction and processing industries.</p></article><article class="mtrust__card"><h3>Service and spare parts</h3><p>Genuine parts, maintenance schedules and service engineer support.</p></article><article class="mtrust__card"><h3>Presence in 4 countries</h3><p>Russia, Kazakhstan, India and the UAE — official MEISHUO representatives.</p></article><article class="mtrust__card"><h3>Documents and certificates</h3><p>Conformity documents and technical documentation in the documents section.</p></article><article class="mtrust__card"><h3>Training and commissioning</h3><p>Operator training and equipment commissioning support.</p></article></div></div></section>
+<section class="section section-white" id="contacts"><div class="site-container split-grid"><div><h2 class="range-sec__title">Contact us</h2><p>Reach our export engineering desk directly for quotations, dealer inquiries, or technical specifications.</p><dl class="contact-dl"><dt>Head office</dt><dd>No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</dd><dt>Phone (China)</dt><dd><a href="tel:+8637155597999">+86 371 55597999</a></dd><dt>Email</dt><dd><a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a></dd></dl></div><div class="info-panel"><h3>Send a direct inquiry</h3><form class="inquiry-form" novalidate><input type="hidden" name="type" value="quote"><input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off"><div class="form-group"><label for="pageName">Full name</label><input id="pageName" name="name" type="text" placeholder="Your name" required></div><div class="form-group"><label for="pagePhone">Phone / WhatsApp</label><input id="pagePhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div><div class="form-group"><label for="pageMessage">Requirements</label><textarea id="pageMessage" name="message" rows="3" placeholder="Tell us about your project"></textarea></div><button class="mhd__cta btn-block" type="submit">Submit inquiry</button><p class="form-feedback" role="status" aria-live="polite"></p></form></div></div></section>
 </main>
 <footer class="site-footer">
-  <div class="container footer-grid">
+  <div class="site-container footer-grid">
     <div class="footer-col footer-brand-col">
-      <a class="brand brand-footer" href="index.html"><img class="brand-logo" src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
-      <p class="footer-desc">MEISHUO Engineering Machinery and Equipment Co. Ltd</p>
-      <address class="footer-address">No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
-      <div class="footer-contacts">
-        <a href="tel:+8637155597999">+86 371 55597999</a>
-        <a href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h3 class="footer-heading">Equipment</h3>
-      <ul class="footer-links">
-        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile</a></li>
-        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile</a></li>
-        <li><a href="catalog.html?cat=modular">Modular plants</a></li>
-        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
-        <li><a href="catalog.html?cat=dust">Dust extraction</a></li>
-        <li><a href="catalog.html?cat=special">Special equipment</a></li>
-      </ul>
+      <a class="footer-logo" href="index.html"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="footer-label">Head office:</p>
+      <address class="footer-address">MEISHUO Engineering Machinery and Equipment Co. Ltd, No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
+      <p class="footer-label">Phone in China:</p>
+      <a class="footer-val" href="tel:+8637155597999">+86 371 55597999</a>
+      <p class="footer-label">Email:</p>
+      <a class="footer-val" href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+      <button type="button" class="mhd__cta footer-cta" data-open-modal="quote">CONTACT US</button>
     </div>
     <div class="footer-col">
       <h3 class="footer-heading">Company</h3>
@@ -118,10 +97,21 @@
         <li><button type="button" class="footer-link-btn" data-open-modal="callback">Request a callback</button></li>
       </ul>
     </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Catalogue</h3>
+      <ul class="footer-links">
+        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=modular">Modular crushing and screening equipment</a></li>
+        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
+        <li><a href="catalog.html?cat=dust">Dust extraction equipment</a></li>
+        <li><a href="catalog.html?cat=special">Special equipment</a></li>
+      </ul>
+    </div>
   </div>
   <div class="footer-bottom">
-    <div class="container footer-bottom-inner">
-      <p class="copyright">&copy; 2026 MEISHUO. All rights reserved. (Static preview &mdash; PHP source in repo root)</p>
+    <div class="site-container footer-bottom-inner">
+      <p class="copyright">&copy; 2026 MEISHUO. All rights reserved.</p>
       <ul class="policy-list">
         <li><a href="about.html#contacts">Privacy policy</a></li>
         <li><a href="about.html#contacts">Cookie policy</a></li>
@@ -145,15 +135,15 @@
         <div class="form-group"><label for="inqEmail">Business email</label><input id="inqEmail" name="email" type="email" placeholder="name@company.com"></div>
       </div>
       <div class="form-group"><label for="inqMessage">Project details</label><textarea id="inqMessage" name="message" rows="3" placeholder="Equipment series, rock type, required t/h capacity, destination country"></textarea></div>
-      <button class="btn btn-primary btn-block" type="submit" id="inquirySubmit">Send request</button>
+      <button class="mhd__cta btn-block" type="submit" id="inquirySubmit">Send request</button>
       <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
     </form>
   </div>
 </div>
 <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie consent" hidden>
-  <div class="container cookie-inner">
+  <div class="site-container cookie-inner">
     <p>We use essential cookies to keep this site reliable and remember your language preference.</p>
-    <button class="btn btn-primary btn-sm" type="button" id="cookieAccept">Accept</button>
+    <button class="mhd__cta btn-sm" type="button" id="cookieAccept">Accept</button>
   </div>
 </div>
 <script src="assets/js/i18n.js"></script>
