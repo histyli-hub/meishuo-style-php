@@ -147,7 +147,7 @@ function default_content(): array {
         ],
         'about' => [
             'heading'    => 'Manufacturing built for demanding quarries',
-            'paragraph1' => 'Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.',
+            'paragraph1' => 'Located in Sishui Industrial Park, Zhengzhou, Henan, China, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.',
             'paragraph2' => 'We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.',
             'certs'      => [
                 'Factory acceptance inspection reports',
