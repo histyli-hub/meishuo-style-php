@@ -44,17 +44,12 @@ require __DIR__ . '/includes/header.php';
           $hidden   = !($matchCat && $matchQ);
         ?>
         <article class="product-card" data-category="<?= e($item['cat']) ?>"<?= $hidden ? ' hidden' : '' ?>>
-          <div class="product-media">
+          <a class="product-media" href="product.php?id=<?= e($item['id']) ?>">
             <img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy">
-          </div>
+          </a>
           <div class="product-body">
-            <h2 class="product-title"><?= e($item['title']) ?></h2>
-            <button
-              type="button"
-              class="product-action"
-              data-open-modal="quote"
-              data-prefill="<?= e($item['title']) ?>"
-            >Request specs &amp; quote &rarr;</button>
+            <h2 class="product-title"><a href="product.php?id=<?= e($item['id']) ?>"><?= e($item['title']) ?></a></h2>
+            <a class="product-action" href="product.php?id=<?= e($item['id']) ?>">View specs &amp; models &rarr;</a>
           </div>
         </article>
       <?php endforeach; ?>

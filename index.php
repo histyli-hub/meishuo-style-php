@@ -60,26 +60,26 @@ require __DIR__ . '/includes/header.php';
           <!-- Exact 4 + 2 + 4 row rhythm matching midas-minerals.com -->
           <div class="prod-row prod-row--4">
             <?php foreach (array_slice($items, 0, 4) as $item): ?>
-              <article class="mcard" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
           <div class="prod-row prod-row--2">
             <?php foreach (array_slice($items, 4, 2) as $item): ?>
-              <article class="mcard mcard--wide" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard mcard--wide" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
           <div class="prod-row prod-row--4">
             <?php foreach (array_slice($items, 6, 4) as $item): ?>
-              <article class="mcard" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
 
@@ -87,37 +87,37 @@ require __DIR__ . '/includes/header.php';
           <!-- 4 + 3 row rhythm -->
           <div class="prod-row prod-row--4">
             <?php foreach (array_slice($items, 0, 4) as $item): ?>
-              <article class="mcard" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
           <div class="prod-row prod-row--3">
             <?php foreach (array_slice($items, 4, 3) as $item): ?>
-              <article class="mcard" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
 
         <?php elseif ($cnt === 1): ?>
           <div class="prod-row prod-row--single">
             <?php $item = $items[0]; ?>
-            <article class="mcard mcard--single" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+            <a class="mcard mcard--single" href="product.php?id=<?= e($item['id']) ?>">
               <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
               <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-            </article>
+            </a>
           </div>
 
         <?php else: ?>
           <div class="prod-row prod-row--3">
             <?php foreach ($items as $item): ?>
-              <article class="mcard" data-open-modal="quote" data-prefill="<?= e($item['title']) ?>">
+              <a class="mcard" href="product.php?id=<?= e($item['id']) ?>">
                 <div class="mcard__img"><img src="<?= e($item['image']) ?>" alt="<?= e($item['title']) ?>" loading="lazy"></div>
                 <h4 class="mcard__title"><?= e($item['title']) ?></h4>
-              </article>
+              </a>
             <?php endforeach; ?>
           </div>
         <?php endif; ?>

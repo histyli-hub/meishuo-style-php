@@ -497,5 +497,125 @@
     "assets/images/site/partners/p-20-partner-bonfiglioli.png"
   ],
   "rect_bg": "assets/images/site/hero/bg-rectangle-29.webp",
-  "icon_bg": "assets/images/site/hero/badge-fon-osnovnoj.png"
+  "icon_bg": "assets/images/site/hero/badge-fon-osnovnoj.png",
+  "product_details": {
+    "crawler-01": {
+      "banner": "assets/images/site/mj/banner-x-1-1536x472.webp",
+      "title_en": "Tracked jaw crushers, MJ series",
+      "title_zh": "MJ 系列履带式颚式破碎机",
+      "intro_en": "The MJ series tracked crushing plants feature high-performance jaw crushers for efficient primary crushing of hard rock including granite, basalt, and diabase, as well as construction demolition waste (reinforced concrete, concrete, bricks) and metallurgical slag. E-series models include a vibrating grizzly feeder to pre-screen fines discharged via a side conveyor, while RE models add a detachable single-deck hanging screen and return conveyor.",
+      "intro_zh": "MJ 系列履带式破碎设备配备高性能颚式破碎机，可对各种类型的岩石进行高效粗碎，包括花岗岩、玄武岩、辉绿岩等高强度岩石，也可处理建筑垃圾（钢筋混凝土、混凝土、砖块）和冶金渣。E 系列机型配备振动格筛，可预先筛除细料并通过侧卸料输送机排出；RE 机型另配独立悬挂式单层筛分机和附加回料输送带。",
+      "diagram": "assets/images/site/mj/diagram-mj.png",
+      "models": [
+        {
+          "name": "MJ 150",
+          "image": "assets/images/site/mj/m150-frame-346.png",
+          "specs": {
+            "capacity": "30-210",
+            "weight": "33",
+            "feed": "430",
+            "motor": "75",
+            "diesel": "240",
+            "installed": "94.2"
+          }
+        },
+        {
+          "name": "MJ 160",
+          "image": "assets/images/site/mj/m160-frame-359.webp",
+          "specs": {
+            "capacity": "50-180",
+            "weight": "34",
+            "feed": "510",
+            "motor": "90",
+            "diesel": "240",
+            "installed": "109.2"
+          }
+        },
+        {
+          "name": "MJ 260",
+          "image": "assets/images/site/mj/m260-frame-361.webp",
+          "specs": {
+            "capacity": "150-570",
+            "weight": "51.5",
+            "feed": "595",
+            "motor": "110",
+            "diesel": "320",
+            "installed": "146.8"
+          }
+        },
+        {
+          "name": "MJ 350",
+          "image": "assets/images/site/mj/m350-mj-450_rezultat.webp",
+          "specs": {
+            "capacity": "157-570",
+            "weight": "53",
+            "feed": "637",
+            "motor": "110",
+            "diesel": "320",
+            "installed": "146.8"
+          }
+        },
+        {
+          "name": "MJ 400",
+          "image": "assets/images/site/mj/m400-frame-602.webp",
+          "specs": {
+            "capacity": "160-520",
+            "weight": "58",
+            "feed": "680",
+            "motor": "132",
+            "diesel": "320",
+            "installed": "168.8"
+          }
+        },
+        {
+          "name": "MJ 450",
+          "image": "assets/images/site/mj/m450-frame-368-1.webp",
+          "specs": {
+            "capacity": "175-610",
+            "weight": "64",
+            "feed": "740",
+            "motor": "160",
+            "diesel": "385",
+            "installed": "196.8"
+          }
+        },
+        {
+          "name": "MJ 550",
+          "image": "assets/images/site/mj/m550-frame-399.webp",
+          "specs": {
+            "capacity": "500-800",
+            "weight": "85",
+            "feed": "1000",
+            "motor": "160",
+            "diesel": "154",
+            "installed": "204.2"
+          }
+        },
+        {
+          "name": "MJ 750",
+          "image": "assets/images/site/mj/m750-frame-403.webp",
+          "specs": {
+            "capacity": "160-520",
+            "weight": "156",
+            "feed": "1000",
+            "motor": "220",
+            "diesel": "223",
+            "installed": "196.8"
+          }
+        },
+        {
+          "name": "MJ 850",
+          "image": "assets/images/site/mj/m850-frame-401.webp",
+          "specs": {
+            "capacity": "175-610",
+            "weight": "185",
+            "feed": "1000",
+            "motor": "250",
+            "diesel": "223",
+            "installed": "196.8"
+          }
+        }
+      ]
+    }
+  }
 }

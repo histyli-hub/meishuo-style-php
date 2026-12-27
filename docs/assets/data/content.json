@@ -1,0 +1,621 @@
+{
+  "site": {
+    "brand": "MEISHUO",
+    "legal_name": "MEISHUO Engineering Machinery and Equipment Co. Ltd",
+    "tagline": "PROFESSIONAL MANUFACTURER OF CRUSHING AND SCREENING EQUIPMENT",
+    "description": "MEISHUO specializes in the manufacture of crushing and screening complexes, mobile jaw, impact, cone crushers, screens, washing and dust extraction equipment.",
+    "hero_title": "Meishuo crushing and screening plants",
+    "hero_copy": "INNOVATIVE CRUSHING AND SCREENING TECHNOLOGIES",
+    "hero_cta": "Get a quote",
+    "hero_image": "assets/images/site/hero/hero-image-259.webp",
+    "intro_heading": "Welcome to the world of MEISHUO",
+    "intro_sub": "Manufacturer of professional crushing and screening equipment",
+    "intro_text": "MEISHUO specializes in the manufacture of crushing and screening complexes, following the philosophy of \"Innovation, intelligence, efficiency and leadership\". Our headquarters, founded in 2008, covers a production area of 80,000 square meters. Our range includes eight series with more than 30 patented technologies for the production of non-metallic materials, the mining industry and construction waste processing.",
+    "cta_title": "Planning a crushing or screening line?",
+    "cta_copy": "Send your feed material, target capacity, and site requirements to receive a tailored equipment layout.",
+    "contact": {
+      "address": "No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China",
+      "phone": "+86 371 55597999",
+      "phone_hr": "+8637155597999",
+      "email": "info@meishuo-minerals.com",
+      "telegram": "https://t.me/Meishuo_Mineralsbot"
+    }
+  },
+  "about": {
+    "heading": "Manufacturing built for demanding quarries",
+    "paragraph1": "MEISHUO specializes in the manufacture of crushing and screening complexes, following the philosophy of \"Innovation, intelligence, efficiency and leadership\". Founded in 2008, our headquarters covers a production area of 80,000 square meters.",
+    "paragraph2": "Our range includes eight series with more than 30 patented technologies for the production of non-metallic materials, the mining industry and construction waste processing.",
+    "certs": [
+      "Factory acceptance inspection reports",
+      "Operator, safety, and maintenance manuals",
+      "Electrical and hydraulic schematic packages",
+      "Spare parts catalogues with serial tracking"
+    ]
+  },
+  "stats": [
+    {
+      "num": "4",
+      "label": "countries"
+    },
+    {
+      "num": "11",
+      "label": "equipment series"
+    },
+    {
+      "num": "98",
+      "label": "models in catalog"
+    },
+    {
+      "num": "9",
+      "label": "support languages"
+    }
+  ],
+  "categories": {
+    "all": "All equipment",
+    "crawler": "Mobile crushing and screening plants on crawler chassis",
+    "wheeled": "Mobile crushing and screening plants on a wheeled chassis",
+    "modular": "Modular crushing and screening plants",
+    "washing": "Washing equipment",
+    "dust": "Dust extraction equipment",
+    "special": "Special equipment"
+  },
+  "products": [
+    {
+      "id": "crawler-01",
+      "cat": "crawler",
+      "series": "",
+      "title": "Tracked jaw crushers, MJ series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-01-img_20210908_113114x-1.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-02",
+      "cat": "crawler",
+      "series": "",
+      "title": "MI series tracked impact crushers",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-02-ozvi8670x1-1.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-03",
+      "cat": "crawler",
+      "series": "",
+      "title": "MC series crawler-mounted cone crushers",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-03-glav-converted.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-04",
+      "cat": "crawler",
+      "series": "",
+      "title": "Tracked VSI cubizer crusher",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-04-123.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-05",
+      "cat": "crawler",
+      "series": "",
+      "title": "TX series tracked crushing and screening complexes",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-05-112.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-06",
+      "cat": "crawler",
+      "series": "",
+      "title": "MBC and MHF series tracked conveyors",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-06-frame-568-converted.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-07",
+      "cat": "crawler",
+      "series": "",
+      "title": "MSZ series crawler-mounted scalping screens",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-07-4323.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-08",
+      "cat": "crawler",
+      "series": "",
+      "title": "MDS series crawler-mounted inclined screens",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-08-53443.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-09",
+      "cat": "crawler",
+      "series": "",
+      "title": "MS series tracked inclined screening plants",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-09-plashka-dlja-glav-stra.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "crawler-10",
+      "cat": "crawler",
+      "series": "",
+      "title": "MSH series tracked horizontal screens",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/crawler-10-image_20260806104816_75_5-1.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "wheeled-01",
+      "cat": "wheeled",
+      "series": "",
+      "title": "Wheeled jaw crushers of the CJ series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/wheeled-01-123.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-01",
+      "cat": "modular",
+      "series": "",
+      "title": "SJ series modular jaw crushing plants",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-01-shhekovye-sj.png",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-02",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular impact (HSI) crushing plants of the SI series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-02-drobilka.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-03",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular cone crushing plants of the SC series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-03-frame-568-converted-1.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-04",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular impact (VSI) crushing plants of the SV series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-04-frame-635.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-05",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular inclined screening plants, SS series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-05-plashka-converted.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-06",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular inclined screening plants of the SSZ series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-06-dlja-glavnoj-stranicy.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "modular-07",
+      "cat": "modular",
+      "series": "",
+      "title": "Modular horizontal screening plants of the SSH series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/modular-07-sortirovoch-ssh-1.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-01",
+      "cat": "washing",
+      "series": "",
+      "title": "LDT series crawler-mounted washing equipment",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-01-ukfd-cnh.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-02",
+      "cat": "washing",
+      "series": "",
+      "title": "High-frequency dewatering screens",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-02-image-3465699.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-03",
+      "cat": "washing",
+      "series": "",
+      "title": "Washing equipment",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-03-mojka-na-glav-str.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-04",
+      "cat": "washing",
+      "series": "",
+      "title": "Crushed stone washing plants",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-04-image-317-converted.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-05",
+      "cat": "washing",
+      "series": "",
+      "title": "Modular SSF series plants for screening and washing of crushed stone",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-05-image-3465695.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "washing-06",
+      "cat": "washing",
+      "series": "",
+      "title": "Modular plants for screening and washing of crushed stone, SS series",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/washing-06-image-3465698.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "dust-01",
+      "cat": "dust",
+      "series": "",
+      "title": "Dust extraction systems",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/dust-01-plashka-2.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "special-01",
+      "cat": "special",
+      "series": "",
+      "title": "Trommels",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-01-frame-502.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "special-02",
+      "cat": "special",
+      "series": "",
+      "title": "Conveyors",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-02-image-244.png",
+      "icon": "complex"
+    },
+    {
+      "id": "special-03",
+      "cat": "special",
+      "series": "",
+      "title": "Magnetic separators",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-03-magn-separ-2.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "special-04",
+      "cat": "special",
+      "series": "",
+      "title": "Modular belt feeders",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-04-image-4-1-1-converted.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "special-05",
+      "cat": "special",
+      "series": "",
+      "title": "Diesel generators",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-05-generator-1536x864.webp",
+      "icon": "complex"
+    },
+    {
+      "id": "special-06",
+      "cat": "special",
+      "series": "",
+      "title": "Control cabins",
+      "capacity": "",
+      "summary": "",
+      "image": "assets/images/site/products/special-06-kabina-novaja.webp",
+      "icon": "complex"
+    }
+  ],
+  "news": [
+    {
+      "date": "25 Dec 2026",
+      "title": "Thank you for being with us! MEISHUO wishes customers and partners a Merry Christmas and a Happy New Year",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-01-midas-minerals-warm-holiday-greeting-2026-en-card-76.jpg"
+    },
+    {
+      "date": "18 Dec 2026",
+      "title": "MEISHUO SS3618 Rinser — professional material sorting with washing",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-02-ms3618rinser-768x432.jpg"
+    },
+    {
+      "date": "10 Dec 2026",
+      "title": "MEISHUO TX4 — one machine, one control panel, one operator. Crushing without rehandling.",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-03-1000001287-768x410.jpg"
+    },
+    {
+      "date": "02 Dec 2026",
+      "title": "MEISHUO put into operation a crushing and screening plant with a capacity of 350 t/h in the Novosibirsk region",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-04-dsh-news-photo-1-768x432.jpg"
+    },
+    {
+      "date": "18 Nov 2026",
+      "title": "How to Choose Crushing and Screening Equipment for a Quarry and Construction Waste Recycling",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-05-1_rezultat-768x420.webp"
+    },
+    {
+      "date": "04 Oct 2026",
+      "title": "Mining and Metals Central Asia 2026",
+      "excerpt": "",
+      "image": "assets/images/site/news/news-06-image-3465717.webp"
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Manufacturing and quality control",
+      "text": "MEISHUO manufacturing and control of key equipment components."
+    },
+    {
+      "title": "Crushing and screening expertise",
+      "text": "Solutions for mining, construction and processing industries."
+    },
+    {
+      "title": "Service and spare parts",
+      "text": "Genuine parts, maintenance schedules and service engineer support."
+    },
+    {
+      "title": "Presence in 4 countries",
+      "text": "Russia, Kazakhstan, India and the UAE — official MEISHUO representatives."
+    },
+    {
+      "title": "Documents and certificates",
+      "text": "Conformity documents and technical documentation in the documents section."
+    },
+    {
+      "title": "Training and commissioning",
+      "text": "Operator training and equipment commissioning support."
+    }
+  ],
+  "trusted_photos": [
+    "assets/images/site/trusted/t-01-1_rezultat.webp",
+    "assets/images/site/trusted/t-02-uchebnyj-klass-1.webp",
+    "assets/images/site/trusted/t-03-servis2_rezultat.webp"
+  ],
+  "clients": [
+    "assets/images/site/clients/c-01-slide1_shape00_6c4a572a.jpg",
+    "assets/images/site/clients/c-02-slide1_shape03_dbf9c488.png",
+    "assets/images/site/clients/c-03-slide1_shape04_879c0898.jpg",
+    "assets/images/site/clients/c-04-slide1_shape06_7aba65b5.png",
+    "assets/images/site/clients/c-05-slide1_shape08_7756b83a.png",
+    "assets/images/site/clients/c-06-slide1_shape09_1a24e384.png",
+    "assets/images/site/clients/c-07-slide1_shape10_a1c44e59.png",
+    "assets/images/site/clients/c-08-slide1_shape11_ec158dc4.jpg",
+    "assets/images/site/clients/c-09-slide1_shape12_f6d9e730.jpg",
+    "assets/images/site/clients/c-10-slide1_shape13_972f923f.png",
+    "assets/images/site/clients/c-11-slide1_shape15_005bf41f.png",
+    "assets/images/site/clients/c-12-slide1_shape16_55ec68b3.jpg",
+    "assets/images/site/clients/c-13-slide1_shape17_2614dc25.jpg",
+    "assets/images/site/clients/c-14-slide1_shape21_ede88d62.jpg",
+    "assets/images/site/clients/c-15-slide1_shape22_b81ed1b8.png",
+    "assets/images/site/clients/c-16-slide1_shape23_d68e00b4.jpg",
+    "assets/images/site/clients/c-17-slide1_shape00_6c4a572a.jpg",
+    "assets/images/site/clients/c-18-slide1_shape03_dbf9c488.png",
+    "assets/images/site/clients/c-19-slide1_shape04_879c0898.jpg",
+    "assets/images/site/clients/c-20-slide1_shape06_7aba65b5.png",
+    "assets/images/site/clients/c-21-slide1_shape08_7756b83a.png",
+    "assets/images/site/clients/c-22-slide1_shape09_1a24e384.png",
+    "assets/images/site/clients/c-23-slide1_shape10_a1c44e59.png",
+    "assets/images/site/clients/c-24-slide1_shape11_ec158dc4.jpg",
+    "assets/images/site/clients/c-25-slide1_shape12_f6d9e730.jpg",
+    "assets/images/site/clients/c-26-slide1_shape13_972f923f.png",
+    "assets/images/site/clients/c-27-slide1_shape15_005bf41f.png",
+    "assets/images/site/clients/c-28-slide1_shape16_55ec68b3.jpg",
+    "assets/images/site/clients/c-29-slide1_shape17_2614dc25.jpg",
+    "assets/images/site/clients/c-30-slide1_shape21_ede88d62.jpg",
+    "assets/images/site/clients/c-31-slide1_shape22_b81ed1b8.png",
+    "assets/images/site/clients/c-32-slide1_shape23_d68e00b4.jpg"
+  ],
+  "partners": [
+    "assets/images/site/partners/p-01-partner-weichai.png",
+    "assets/images/site/partners/p-02-partner-varta.png",
+    "assets/images/site/partners/p-03-partner-stamford.png",
+    "assets/images/site/partners/p-04-partner-schneider.png",
+    "assets/images/site/partners/p-05-partner-sauer-danfoss.png",
+    "assets/images/site/partners/p-06-partner-rosta.png",
+    "assets/images/site/partners/p-07-partner-qt-fluid.jpg",
+    "assets/images/site/partners/p-08-partner-oli.jpg",
+    "assets/images/site/partners/p-09-partner-eaton.jpg",
+    "assets/images/site/partners/p-10-partner-bonfiglioli.png",
+    "assets/images/site/partners/p-11-partner-weichai.png",
+    "assets/images/site/partners/p-12-partner-varta.png",
+    "assets/images/site/partners/p-13-partner-stamford.png",
+    "assets/images/site/partners/p-14-partner-schneider.png",
+    "assets/images/site/partners/p-15-partner-sauer-danfoss.png",
+    "assets/images/site/partners/p-16-partner-rosta.png",
+    "assets/images/site/partners/p-17-partner-qt-fluid.jpg",
+    "assets/images/site/partners/p-18-partner-oli.jpg",
+    "assets/images/site/partners/p-19-partner-eaton.jpg",
+    "assets/images/site/partners/p-20-partner-bonfiglioli.png"
+  ],
+  "rect_bg": "assets/images/site/hero/bg-rectangle-29.webp",
+  "icon_bg": "assets/images/site/hero/badge-fon-osnovnoj.png",
+  "product_details": {
+    "crawler-01": {
+      "banner": "assets/images/site/mj/banner-x-1-1536x472.webp",
+      "title_en": "Tracked jaw crushers, MJ series",
+      "title_zh": "MJ 系列履带式颚式破碎机",
+      "intro_en": "The MJ series tracked crushing plants feature high-performance jaw crushers for efficient primary crushing of hard rock including granite, basalt, and diabase, as well as construction demolition waste (reinforced concrete, concrete, bricks) and metallurgical slag. E-series models include a vibrating grizzly feeder to pre-screen fines discharged via a side conveyor, while RE models add a detachable single-deck hanging screen and return conveyor.",
+      "intro_zh": "MJ 系列履带式破碎设备配备高性能颚式破碎机，可对各种类型的岩石进行高效粗碎，包括花岗岩、玄武岩、辉绿岩等高强度岩石，也可处理建筑垃圾（钢筋混凝土、混凝土、砖块）和冶金渣。E 系列机型配备振动格筛，可预先筛除细料并通过侧卸料输送机排出；RE 机型另配独立悬挂式单层筛分机和附加回料输送带。",
+      "diagram": "assets/images/site/mj/diagram-mj.png",
+      "models": [
+        {
+          "name": "MJ 150",
+          "image": "assets/images/site/mj/m150-frame-346.png",
+          "specs": {
+            "capacity": "30-210",
+            "weight": "33",
+            "feed": "430",
+            "motor": "75",
+            "diesel": "240",
+            "installed": "94.2"
+          }
+        },
+        {
+          "name": "MJ 160",
+          "image": "assets/images/site/mj/m160-frame-359.webp",
+          "specs": {
+            "capacity": "50-180",
+            "weight": "34",
+            "feed": "510",
+            "motor": "90",
+            "diesel": "240",
+            "installed": "109.2"
+          }
+        },
+        {
+          "name": "MJ 260",
+          "image": "assets/images/site/mj/m260-frame-361.webp",
+          "specs": {
+            "capacity": "150-570",
+            "weight": "51.5",
+            "feed": "595",
+            "motor": "110",
+            "diesel": "320",
+            "installed": "146.8"
+          }
+        },
+        {
+          "name": "MJ 350",
+          "image": "assets/images/site/mj/m350-mj-450_rezultat.webp",
+          "specs": {
+            "capacity": "157-570",
+            "weight": "53",
+            "feed": "637",
+            "motor": "110",
+            "diesel": "320",
+            "installed": "146.8"
+          }
+        },
+        {
+          "name": "MJ 400",
+          "image": "assets/images/site/mj/m400-frame-602.webp",
+          "specs": {
+            "capacity": "160-520",
+            "weight": "58",
+            "feed": "680",
+            "motor": "132",
+            "diesel": "320",
+            "installed": "168.8"
+          }
+        },
+        {
+          "name": "MJ 450",
+          "image": "assets/images/site/mj/m450-frame-368-1.webp",
+          "specs": {
+            "capacity": "175-610",
+            "weight": "64",
+            "feed": "740",
+            "motor": "160",
+            "diesel": "385",
+            "installed": "196.8"
+          }
+        },
+        {
+          "name": "MJ 550",
+          "image": "assets/images/site/mj/m550-frame-399.webp",
+          "specs": {
+            "capacity": "500-800",
+            "weight": "85",
+            "feed": "1000",
+            "motor": "160",
+            "diesel": "154",
+            "installed": "204.2"
+          }
+        },
+        {
+          "name": "MJ 750",
+          "image": "assets/images/site/mj/m750-frame-403.webp",
+          "specs": {
+            "capacity": "160-520",
+            "weight": "156",
+            "feed": "1000",
+            "motor": "220",
+            "diesel": "223",
+            "installed": "196.8"
+          }
+        },
+        {
+          "name": "MJ 850",
+          "image": "assets/images/site/mj/m850-frame-401.webp",
+          "specs": {
+            "capacity": "175-610",
+            "weight": "185",
+            "feed": "1000",
+            "motor": "250",
+            "diesel": "223",
+            "installed": "196.8"
+          }
+        }
+      ]
+    }
+  }
+}

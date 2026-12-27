@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | MEISHUO</title>
+  <meta name="description" content="MEISHUO specializes in the manufacture of crushing and screening complexes, mobile jaw, impact, cone crushers, screens, washing and dust extraction equipment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="mhd" id="siteHeader">
+  <div class="mhd__inner">
+    <div class="mhd__brand">
+      <a class="mhd__logo" href="index.html" aria-label="MEISHUO Home"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="mhd__tagline">PROFESSIONAL MANUFACTURER OF CRUSHING AND SCREENING EQUIPMENT</p>
+    </div>
+    <div class="mhd__actions">
+      <form class="mhd__search" action="catalog.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search equipment..." aria-label="Search equipment">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg></button>
+      </form>
+      <button class="mhd__cta" type="button" data-open-modal="quote">Get a quote</button>
+      <button class="mhd__burger" id="mobileToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mhd__nav" id="mainNav" aria-label="Primary navigation">
+    <div class="mhd__nav-inner">
+      <ul class="mhd__menu">
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html">Home</a></div></li>
+        <li class="mhd__item has-sub is-active">
+          <div class="mhd__row"><a class="mhd__link" href="catalog.html">Catalogue <svg class="mhd__caret-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></a></div>
+          <div class="mhd__sub">
+            <a class="mhd__sublink" href="catalog.html?cat=crawler">Crawler-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=wheeled">Wheel-mounted mobile</a>
+            <a class="mhd__sublink" href="catalog.html?cat=modular">Modular plants</a>
+            <a class="mhd__sublink" href="catalog.html?cat=washing">Washing equipment</a>
+            <a class="mhd__sublink" href="catalog.html?cat=dust">Dust extraction</a>
+            <a class="mhd__sublink" href="catalog.html?cat=special">Special equipment</a>
+          </div>
+        </li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#strengths">Solutions</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="index.html#news">News</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html">About</a></div></li>
+        <li class="mhd__item"><div class="mhd__row"><a class="mhd__link" href="about.html#contacts">Contacts</a></div></li>
+      </ul>
+      <div class="mhd__nav-lang">
+        <div class="lang-switch">
+          <button class="lang-btn" type="button" id="langBtn" aria-expanded="false" aria-haspopup="listbox">
+            <span id="currentLang">EN</span>
+            <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox"><li><button type="button" data-lang="EN">EN &middot; English</button></li><li><button type="button" data-lang="ZH">ZH &middot; 中文</button></li><li><button type="button" data-lang="RU">RU &middot; Русский</button></li><li><button type="button" data-lang="DE">DE &middot; Deutsch</button></li><li><button type="button" data-lang="FR">FR &middot; Français</button></li><li><button type="button" data-lang="TR">TR &middot; Türkçe</button></li></ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="mhd-spacer" aria-hidden="true"></div>
+<main>
+<div id="productDetailRoot">
+  <section class="series-banner" id="pdBanner">
+    <div class="series-banner__overlay" aria-hidden="true"></div>
+    <div class="site-container series-banner__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span>/</span>
+        <a id="pdCatLink" href="catalog.html">Catalogue</a><span>/</span>
+        <span id="pdCrumb">Loading...</span>
+      </nav>
+      <h1 class="series-banner__title" id="pdTitle">Equipment details</h1>
+    </div>
+  </section>
+  <section class="series-intro"><div class="site-container"><p class="series-intro__text" id="pdIntro"></p></div></section>
+  <section class="models-sec"><div class="site-container" id="pdModelsWrap"></div></section>
+  <section class="diagram-sec" id="pdDiagramSec" hidden><div class="site-container"><h2 class="range-sec__title">Working principle diagram</h2><div class="diagram-frame"><img id="pdDiagramImg" alt="Working diagram"></div></div></section>
+  <section class="section section-white"><div class="site-container"><h2 class="range-sec__title">Related equipment</h2><div class="prod-row prod-row--4" id="pdRelated"></div></div></section>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  const id = new URLSearchParams(location.search).get('id') || 'crawler-01';
+  const res = await fetch('assets/data/content.json');
+  const cms = await res.json();
+  const products = cms.products || [];
+  const p = products.find(x => x.id === id) || products[0];
+  const detail = (cms.product_details || {})[p.id] || null;
+  const catLabel = (cms.categories || {})[p.cat] || 'Equipment';
+  document.title = `${p.title} | ${cms.site.brand}`;
+  document.getElementById('pdBanner').style.backgroundImage = `url('${(detail && detail.banner) || p.image}')`;
+  document.getElementById('pdCatLink').textContent = catLabel;
+  document.getElementById('pdCatLink').href = `catalog.html?cat=${p.cat}`;
+  document.getElementById('pdCrumb').textContent = p.title;
+  document.getElementById('pdTitle').textContent = p.title;
+  document.getElementById('pdIntro').textContent = (detail && detail.intro_en) || `Engineered by ${cms.site.brand} for continuous heavy-duty quarry, mining, and construction recycling operations. Contact our engineering team for full configuration drawings, foundation notes, and capacity calculations matched to your material.`;
+
+  const wrap = document.getElementById('pdModelsWrap');
+  if (detail && detail.models && detail.models.length) {
+    wrap.innerHTML = `<div class="models-grid">${detail.models.map(m => {
+      const s = m.specs || {};
+      return `<article class="model-card">
+        <div class="model-card__img"><img src="${m.image}" alt="${m.name}" loading="lazy"></div>
+        <div class="model-card__body">
+          <h3 class="model-card__title">${m.name}</h3>
+          <dl class="model-specs">
+            <div><dt>Capacity, t/h</dt><dd>${s.capacity || '-'}</dd></div>
+            <div><dt>Operating weight, t</dt><dd>${s.weight || '-'}</dd></div>
+            <div><dt>Max feed size, mm</dt><dd>${s.feed || '-'}</dd></div>
+            <div><dt>Crusher motor power, kW</dt><dd>${s.motor || '-'}</dd></div>
+            <div><dt>Diesel power, kW</dt><dd>${s.diesel || '-'}</dd></div>
+            <div><dt>Installed power, kW</dt><dd>${s.installed || '-'}</dd></div>
+          </dl>
+          <div class="model-card__actions">
+            <button type="button" class="model-link-btn" data-open-modal="quote" data-prefill="${m.name}">Read more...</button>
+            <button type="button" class="mhd__cta btn-sm" data-open-modal="quote" data-prefill="Order ${m.name}">Order</button>
+          </div>
+        </div>
+      </article>`;
+    }).join('')}</div>`;
+  } else {
+    wrap.innerHTML = `<div class="split-grid">
+      <div class="series-feature-img"><img src="${p.image}" alt="${p.title}"></div>
+      <div class="info-panel">
+        <h2 style="margin-top:0;">Technical highlights</h2>
+        <ul class="clean-list">
+          <li>Heavy-duty structural frame built for quarry &amp; mining shifts</li>
+          <li>High-efficiency hydraulic &amp; electrical drive protection</li>
+          <li>Quick transport mobilization and simplified maintenance access</li>
+          <li>Full commissioning, spare parts, and operator training support</li>
+        </ul>
+        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="mhd__cta" data-open-modal="quote" data-prefill="${p.title}">Request full datasheet &amp; quote</button>
+          <a class="mtrust__btn mtrust__btn--ghost" href="catalog.html?cat=${p.cat}">Back to category</a>
+        </div>
+      </div>
+    </div>`;
+  }
+  if (detail && detail.diagram) {
+    document.getElementById('pdDiagramImg').src = detail.diagram;
+    document.getElementById('pdDiagramSec').hidden = false;
+  }
+  const rel = products.filter(x => x.cat === p.cat && x.id !== p.id).slice(0, 4);
+  document.getElementById('pdRelated').innerHTML = rel.map(r =>
+    `<a class="mcard" href="product.html?id=${r.id}"><div class="mcard__img"><img src="${r.image}" alt="${r.title}" loading="lazy"></div><h4 class="mcard__title">${r.title}</h4></a>`
+  ).join('');
+  // Re-bind modal triggers & active language for injected nodes
+  document.querySelectorAll('#productDetailRoot [data-open-modal]').forEach(el => {
+    el.addEventListener('click', () => {
+      const m = document.getElementById('inquiryModal');
+      const msg = document.getElementById('inqMessage');
+      if (msg) msg.value = 'Interested in: ' + (el.dataset.prefill || '') + '\n';
+      if (m) { m.classList.add('is-open'); m.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
+    });
+  });
+  const lang = localStorage.getItem('meishuo_lang') || 'EN';
+  if (window.applyLanguage && lang !== 'EN') window.applyLanguage(lang);
+});
+</script>
+</main>
+<footer class="site-footer">
+  <div class="site-container footer-grid">
+    <div class="footer-col footer-brand-col">
+      <a class="footer-logo" href="index.html"><img src="assets/images/logo-meishuo.png" alt="MEISHUO"></a>
+      <p class="footer-label">Head office:</p>
+      <address class="footer-address">MEISHUO Engineering Machinery and Equipment Co. Ltd, No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China</address>
+      <p class="footer-label">Phone in China:</p>
+      <a class="footer-val" href="tel:+8637155597999">+86 371 55597999</a>
+      <p class="footer-label">Email:</p>
+      <a class="footer-val" href="mailto:info@meishuo-minerals.com">info@meishuo-minerals.com</a>
+      <button type="button" class="mhd__cta footer-cta" data-open-modal="quote">CONTACT US</button>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Company</h3>
+      <ul class="footer-links">
+        <li><a href="about.html">Company history</a></li>
+        <li><a href="index.html#news">Company news</a></li>
+        <li><a href="about.html#presence">Completed projects</a></li>
+        <li><a href="about.html#certificates">Documents &amp; certificates</a></li>
+        <li><button type="button" class="footer-link-btn" data-open-modal="dealer">Become a dealer</button></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Service &amp; support</h3>
+      <ul class="footer-links">
+        <li><a href="about.html#service">Genuine spare parts</a></li>
+        <li><a href="about.html#service">Telematics Link Pro</a></li>
+        <li><a href="about.html#service">Service &amp; warranty</a></li>
+        <li><a href="about.html#service">Training programs</a></li>
+        <li><button type="button" class="footer-link-btn" data-open-modal="callback">Request a callback</button></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="footer-heading">Catalogue</h3>
+      <ul class="footer-links">
+        <li><a href="catalog.html?cat=crawler">Crawler-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=wheeled">Wheel-mounted mobile equipment</a></li>
+        <li><a href="catalog.html?cat=modular">Modular crushing and screening equipment</a></li>
+        <li><a href="catalog.html?cat=washing">Washing equipment</a></li>
+        <li><a href="catalog.html?cat=dust">Dust extraction equipment</a></li>
+        <li><a href="catalog.html?cat=special">Special equipment</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="site-container footer-bottom-inner">
+      <p class="copyright">&copy; 2026 MEISHUO. All rights reserved.</p>
+      <ul class="policy-list">
+        <li><a href="about.html#contacts">Privacy policy</a></li>
+        <li><a href="about.html#contacts">Cookie policy</a></li>
+        <li><a href="about.html#contacts">Terms of use</a></li>
+        <li><a href="about.html#contacts">Personal data consent</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="modal-backdrop" id="inquiryModal" aria-hidden="true">
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Close dialog">&times;</button>
+    <h2 class="modal-title" id="modalTitle">Order MEISHUO equipment</h2>
+    <p class="modal-subtitle" id="modalSubtitle">Share your material, target capacity, and contact details for a tailored proposal.</p>
+    <form id="inquiryForm" class="inquiry-form" novalidate>
+      <input type="hidden" name="type" id="inquiryType" value="quote">
+      <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off">
+      <div class="form-group"><label for="inqName">Full name</label><input id="inqName" name="name" type="text" placeholder="Your name" required></div>
+      <div class="form-row">
+        <div class="form-group"><label for="inqPhone">Phone / WhatsApp</label><input id="inqPhone" name="phone" type="tel" placeholder="+86 / +7 / international" required></div>
+        <div class="form-group"><label for="inqEmail">Business email</label><input id="inqEmail" name="email" type="email" placeholder="name@company.com"></div>
+      </div>
+      <div class="form-group"><label for="inqMessage">Project details</label><textarea id="inqMessage" name="message" rows="3" placeholder="Equipment series, rock type, required t/h capacity, destination country"></textarea></div>
+      <button class="mhd__cta btn-block" type="submit" id="inquirySubmit">Send request</button>
+      <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+<div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie consent" hidden>
+  <div class="site-container cookie-inner">
+    <p>We use essential cookies to keep this site reliable and remember your language preference.</p>
+    <button class="mhd__cta btn-sm" type="button" id="cookieAccept">Accept</button>
+  </div>
+</div>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
