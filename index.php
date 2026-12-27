@@ -11,12 +11,12 @@ require __DIR__ . '/includes/header.php';
 
 <!-- Full-bleed Industrial Hero -->
 <section class="hero" aria-label="Hero">
-  <div class="hero-backdrop" aria-hidden="true"></div>
+  <div class="hero-backdrop" style="background-image: linear-gradient(90deg, rgba(16,19,22,0.9) 0%, rgba(16,19,22,0.68) 46%, rgba(16,19,22,0.25) 100%), url('<?= e($SITE['hero_image']) ?>');" aria-hidden="true"></div>
   <div class="container hero-inner">
-    <h1 class="hero-title">Innovative crushing and screening technologies</h1>
-    <p class="hero-copy">Professional mobile, wheeled, and modular plants engineered for high-output mining, aggregates, and recycling operations.</p>
+    <h1 class="hero-title"><?= e($SITE['hero_title']) ?></h1>
+    <p class="hero-copy"><?= e($SITE['hero_copy']) ?></p>
     <div class="hero-cta">
-      <a class="btn btn-primary btn-lg" href="catalog.php">Explore product range</a>
+      <a class="btn btn-primary btn-lg" href="catalog.php"><?= e($SITE['hero_cta']) ?></a>
     </div>
   </div>
 </section>
@@ -108,8 +108,8 @@ require __DIR__ . '/includes/header.php';
 <section class="cta-band">
   <div class="container cta-band-inner">
     <div>
-      <h2 class="cta-title">Planning a crushing or screening line?</h2>
-      <p class="cta-copy">Send your feed material, target capacity, and site requirements to receive a tailored equipment layout.</p>
+      <h2 class="cta-title"><?= e($SITE['cta_title']) ?></h2>
+      <p class="cta-copy"><?= e($SITE['cta_copy']) ?></p>
     </div>
     <button class="btn btn-dark btn-lg" type="button" data-open-modal="quote">Get a quote</button>
   </div>

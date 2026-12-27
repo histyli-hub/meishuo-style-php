@@ -1,23 +1,26 @@
 <?php
 /**
- * Site configuration & brand tokens (Style Backup Template).
- * Edit this file to rebrand the entire site in seconds.
+ * Site configuration & brand tokens (powered by storage/content.json + admin/).
  */
+require_once __DIR__ . '/content.php';
+
+$CMS = load_content();
+$CMS_SITE = $CMS['site'];
 
 $SITE = [
-    'brand'        => 'MIDAS',
-    'legal_name'   => 'MIDAS Engineering Machinery and Equipment Co. Ltd',
-    'tagline'      => 'Innovative crushing and screening technologies',
-    'description'  => 'Manufacturer of professional mobile and modular crushing, screening, washing, and conveying plants for mining, aggregates, and recycling.',
+    'brand'        => $CMS_SITE['brand'],
+    'legal_name'   => $CMS_SITE['legal_name'],
+    'tagline'      => $CMS_SITE['tagline'],
+    'description'  => $CMS_SITE['description'],
+    'hero_title'   => $CMS_SITE['hero_title'],
+    'hero_copy'    => $CMS_SITE['hero_copy'],
+    'hero_cta'     => $CMS_SITE['hero_cta'],
+    'hero_image'   => $CMS_SITE['hero_image'],
+    'cta_title'    => $CMS_SITE['cta_title'],
+    'cta_copy'     => $CMS_SITE['cta_copy'],
     'lang'         => 'en',
     'year'         => date('Y'),
-    'contact'      => [
-        'address'  => 'No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China',
-        'phone'    => '+86 371 55597999',
-        'phone_hr' => '+8637155597999',
-        'email'    => 'info@midas-minerals.com',
-        'telegram' => 'https://t.me/Midas_Mineralsbot',
-    ],
+    'contact'      => $CMS_SITE['contact'],
     // Supported languages for the switcher UI (extend with i18n JSON/arrays as needed)
     'languages' => [
         ['code' => 'en', 'label' => 'EN', 'name' => 'English'],

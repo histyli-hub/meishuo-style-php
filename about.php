@@ -18,17 +18,16 @@ require __DIR__ . '/includes/header.php';
 <section class="section section-light" id="presence">
   <div class="container split-grid">
     <div>
-      <h2 class="section-title">Manufacturing built for demanding quarries</h2>
-      <p class="body-text">Located in Wuzhi County, Jiaozuo City, Henan Province, our manufacturing base covers steel fabrication, CNC machining, hydraulic integration, and full factory load testing before shipment.</p>
-      <p class="body-text">We supply aggregate producers, mining contractors, and recycling operators with turnkey mobile and modular lines supported by regional spare parts hubs.</p>
+      <h2 class="section-title"><?= e($ABOUT['heading']) ?></h2>
+      <p class="body-text"><?= e($ABOUT['paragraph1']) ?></p>
+      <p class="body-text"><?= e($ABOUT['paragraph2']) ?></p>
     </div>
     <div class="info-panel" id="certificates">
       <h3 class="panel-heading">Documentation and compliance</h3>
       <ul class="clean-list">
-        <li>Factory acceptance inspection reports</li>
-        <li>Operator, safety, and maintenance manuals</li>
-        <li>Electrical and hydraulic schematic packages</li>
-        <li>Spare parts catalogues with serial tracking</li>
+        <?php foreach ($ABOUT['certs'] as $cert): ?>
+          <li><?= e($cert) ?></li>
+        <?php endforeach; ?>
       </ul>
     </div>
   </div>
