@@ -48,10 +48,10 @@ function load_auth(): array {
             return $data;
         }
     }
-    // Default credentials: admin / Midas2026! (change immediately after first login)
+    // Default credentials: admin / Meishuo2026! (change immediately after first login)
     $default = [
         'username'      => 'admin',
-        'password_hash' => password_hash('Midas2026!', PASSWORD_DEFAULT),
+        'password_hash' => password_hash('Meishuo2026!', PASSWORD_DEFAULT),
     ];
     file_put_contents(AUTH_FILE, json_encode($default, JSON_PRETTY_PRINT), LOCK_EX);
     return $default;
@@ -102,7 +102,7 @@ function is_admin_logged_in(): bool {
     if (session_status() !== PHP_SESSION_ACTIVE) {
         session_start();
     }
-    return !empty($_SESSION['midas_admin_user']);
+    return !empty($_SESSION['meishuo_admin_user']);
 }
 
 function list_project_images(): array {
@@ -125,8 +125,8 @@ function list_project_images(): array {
 function default_content(): array {
     return [
         'site' => [
-            'brand'       => 'MIDAS',
-            'legal_name'  => 'MIDAS Engineering Machinery and Equipment Co. Ltd',
+            'brand'       => 'MEISHUO',
+            'legal_name'  => 'MEISHUO Engineering Machinery and Equipment Co. Ltd',
             'tagline'     => 'Innovative crushing and screening technologies',
             'description' => 'Manufacturer of professional mobile and modular crushing, screening, washing, and conveying plants for mining, aggregates, and recycling.',
             'hero_title'  => 'Innovative crushing and screening technologies',
@@ -139,8 +139,8 @@ function default_content(): array {
                 'address'  => 'No. 10, No. 5288, Heshuo Avenue, Wuzhi County, Jiaozuo City, Henan Province, China',
                 'phone'    => '+86 371 55597999',
                 'phone_hr' => '+8637155597999',
-                'email'    => 'info@midas-minerals.com',
-                'telegram' => 'https://t.me/Midas_Mineralsbot',
+                'email'    => 'info@meishuo-minerals.com',
+                'telegram' => 'https://t.me/Meishuo_Mineralsbot',
             ],
         ],
         'about' => [

@@ -1,5 +1,5 @@
 :root {
-  /* Extracted brand tokens from midas-minerals.com */
+  /* Extracted brand tokens from meishuo-minerals.com */
   --color-accent: #FABE00;
   --color-accent-hover: #CD9600;
   --color-accent-deep: #785700;
@@ -158,6 +158,16 @@ textarea {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
+  padding: 5px 12px;
+  background-color: #FFFFFF;
+  border-radius: var(--radius);
+}
+
+.brand-logo {
+  display: block;
+  height: 36px;
+  width: auto;
+  object-fit: contain;
 }
 
 .brand-text {
@@ -165,7 +175,7 @@ textarea {
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: 0.06em;
-  color: var(--color-text-on-dark);
+  color: var(--color-dark);
 }
 
 .main-nav {

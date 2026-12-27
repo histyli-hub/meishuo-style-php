@@ -21,11 +21,7 @@ $activeNav = $activeNav ?? 'home';
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="index.php" aria-label="<?= e($SITE['brand']) ?> Home">
-      <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" stroke="#FABE00" stroke-width="2.2" fill="#2C2C2C"/>
-        <path d="M8 21V11L13.5 17L16 13.5L18.5 17L24 11V21" stroke="#FABE00" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
-      </svg>
-      <span class="brand-text"><?= e($SITE['brand']) ?></span>
+      <img class="brand-logo" src="assets/images/logo-meishuo.png" alt="<?= e($SITE['brand']) ?>">
     </a>
 
     <nav class="main-nav" id="mainNav" aria-label="Primary navigation">

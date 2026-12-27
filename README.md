@@ -1,12 +1,12 @@
-# MIDAS 工业风格 PHP 模板 + 可视化内容管理后台（风格备用）
+# MEISHUO 工业风格 PHP 模板 + 可视化内容管理后台（风格备用）
 
-本模板提取并复刻自 `https://midas-minerals.com/` 的视觉设计规范，采用**零数据库原生 PHP + JSON 文件存储**构建，自带密码保护的可视化后台管理面板 `/admin/`，放到任意 PHP 7.4/8.x 空间即可直接编辑更新内容。
+本模板提取并复刻自 `https://meishuo-minerals.com/` 的视觉设计规范，采用**零数据库原生 PHP + JSON 文件存储**构建，自带密码保护的可视化后台管理面板 `/admin/`，放到任意 PHP 7.4/8.x 空间即可直接编辑更新内容。
 
 ## 后台管理入口（`/admin/`）
 
 - **访问地址**：`http://你的域名/admin/`（本地预览：`http://localhost:8080/admin/`）
 - **默认账号**：`admin`
-- **默认密码**：`Midas2026!`（登录后请第一时间在「账号与备份」中修改）
+- **默认密码**：`Meishuo2026!`（登录后请第一时间在「账号与备份」中修改）
 
 ### 后台功能
 1. **站点与首屏**：编辑品牌名、公司全称、SEO 描述、Hero 大标题/副标题/按钮文案/背景图、底部转化条及地址/电话/邮箱/Telegram。
@@ -19,7 +19,7 @@
 ## 目录结构
 
 ```text
-midas-style-php/
+meishuo-style-php/
 ├── admin/
 │   ├── index.php        # 后台登录页与可视化管理面板
 │   ├── api.php          # 受 Session + CSRF 保护的后台写入/上传接口
@@ -48,7 +48,7 @@ midas-style-php/
 ## 本地启动预览
 
 ```bash
-cd C:\Users\WIT_User\.gemini\antigravity\scratch\midas-style-php
+cd C:\Users\WIT_User\.gemini\antigravity\scratch\meishuo-style-php
 php -S localhost:8080
 ```
 

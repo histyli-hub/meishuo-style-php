@@ -24,7 +24,7 @@
   const langMenu = document.getElementById('langMenu');
   const currentLang = document.getElementById('currentLang');
   if (langBtn && langMenu && currentLang) {
-    const saved = localStorage.getItem('midas_lang');
+    const saved = localStorage.getItem('meishuo_lang');
     if (saved) currentLang.textContent = saved;
 
     langBtn.addEventListener('click', (e) => {
@@ -37,7 +37,7 @@
       btn.addEventListener('click', () => {
         const code = btn.dataset.lang;
         currentLang.textContent = code;
-        localStorage.setItem('midas_lang', code);
+        localStorage.setItem('meishuo_lang', code);
         langMenu.classList.remove('is-open');
         langBtn.setAttribute('aria-expanded', 'false');
       });
@@ -79,7 +79,7 @@
 
   const modalCopy = {
     quote: {
-      title: 'Order MIDAS equipment',
+      title: 'Order MEISHUO equipment',
       subtitle: 'Share your material, target capacity, and contact details for a tailored proposal.',
     },
     callback: {
@@ -167,11 +167,11 @@
   const cookieBar = document.getElementById('cookieBar');
   const cookieAccept = document.getElementById('cookieAccept');
   if (cookieBar && cookieAccept) {
-    if (!localStorage.getItem('midas_cookie_ok')) {
+    if (!localStorage.getItem('meishuo_cookie_ok')) {
       cookieBar.hidden = false;
     }
     cookieAccept.addEventListener('click', () => {
-      localStorage.setItem('midas_cookie_ok', '1');
+      localStorage.setItem('meishuo_cookie_ok', '1');
       cookieBar.hidden = true;
     });
   }

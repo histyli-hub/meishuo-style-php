@@ -1,6 +1,6 @@
 <?php
 /**
- * Protected JSON API for the MIDAS CMS admin panel.
+ * Protected JSON API for the MEISHUO CMS admin panel.
  */
 require_once __DIR__ . '/../config/content.php';
 
@@ -14,7 +14,7 @@ if (!is_admin_logged_in()) {
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && ($_GET['action'] ?? '') === 'export') {
-    header('Content-Disposition: attachment; filename="midas-content-backup-' . date('Ymd-His') . '.json"');
+    header('Content-Disposition: attachment; filename="meishuo-content-backup-' . date('Ymd-His') . '.json"');
     echo json_encode(load_content(), JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     exit;
 }
@@ -37,7 +37,7 @@ $content = load_content();
 
 switch ($action) {
     case 'save_site':
-        $content['site']['brand']       = trim((string)($_POST['brand'] ?? 'MIDAS'));
+        $content['site']['brand']       = trim((string)($_POST['brand'] ?? 'MEISHUO'));
         $content['site']['legal_name']  = trim((string)($_POST['legal_name'] ?? ''));
         $content['site']['tagline']     = trim((string)($_POST['tagline'] ?? ''));
         $content['site']['description'] = trim((string)($_POST['description'] ?? ''));
@@ -194,7 +194,7 @@ switch ($action) {
         }
         $ok = save_auth($newUser, $newPass);
         if ($ok) {
-            $_SESSION['midas_admin_user'] = $newUser;
+            $_SESSION['meishuo_admin_user'] = $newUser;
         }
         echo json_encode(['ok' => $ok, 'message' => $ok ? '账号密码已更新' : '更新失败']);
         break;

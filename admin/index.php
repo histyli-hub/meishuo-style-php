@@ -1,7 +1,7 @@
 <?php
 /**
- * MIDAS CMS Admin Panel (zero-database PHP flat-file backend).
- * Default login: admin / Midas2026!  (please change immediately after login)
+ * MEISHUO CMS Admin Panel (zero-database PHP flat-file backend).
+ * Default login: admin / Meishuo2026!  (please change immediately after login)
  */
 require_once __DIR__ . '/../config/content.php';
 
@@ -14,7 +14,7 @@ if (!is_admin_logged_in() && $_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['l
     $p = (string)($_POST['password'] ?? '');
     if ($u === $auth['username'] && password_verify($p, $auth['password_hash'])) {
         session_regenerate_id(true);
-        $_SESSION['midas_admin_user'] = $u;
+        $_SESSION['meishuo_admin_user'] = $u;
         header('Location: index.php');
         exit;
     }
@@ -32,18 +32,15 @@ if (!is_admin_logged_in()):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>登录后台 | MIDAS CMS</title>
+  <title>登录后台 | MEISHUO CMS</title>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Rubik:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="admin.css">
 </head>
 <body class="login-page">
   <form class="login-card" method="post" action="index.php">
     <div class="login-brand">
-      <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" stroke="#FABE00" stroke-width="2.4" fill="#212529"/>
-        <path d="M8 21V11L13.5 17L16 13.5L18.5 17L24 11V21" stroke="#FABE00" stroke-width="2.4"/>
-      </svg>
-      <span>MIDAS 内容后台</span>
+      <img src="../assets/images/logo-meishuo.png" alt="MEISHUO" style="height:36px;width:auto;object-fit:contain;">
+      <span>内容后台</span>
     </div>
     <?php if ($loginError): ?>
       <p class="err-msg"><?= h($loginError) ?></p>
@@ -58,7 +55,7 @@ if (!is_admin_logged_in()):
       <input id="p" name="password" type="password" required autocomplete="current-password" placeholder="请输入密码">
     </div>
     <button class="btn btn-primary btn-block" type="submit">登录后台</button>
-    <p class="login-hint">默认账号：<code>admin</code> &nbsp;/&nbsp; 默认密码：<code>Midas2026!</code>（登录后请立即修改）</p>
+    <p class="login-hint">默认账号：<code>admin</code> &nbsp;/&nbsp; 默认密码：<code>Meishuo2026!</code>（登录后请立即修改）</p>
   </form>
 </body>
 </html>
@@ -89,12 +86,8 @@ $csrf      = csrf_token();
 <body>
 <div class="admin-shell">
   <aside class="sidebar">
-    <div class="sidebar-brand">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" stroke="#FABE00" stroke-width="2.4" fill="#212529"/>
-        <path d="M8 21V11L13.5 17L16 13.5L18.5 17L24 11V21" stroke="#FABE00" stroke-width="2.4"/>
-      </svg>
-      <span><?= h($site['brand']) ?> CMS</span>
+    <div class="sidebar-brand" style="background:#fff;border-radius:4px;padding:6px 10px;justify-content:center;">
+      <img src="../assets/images/logo-meishuo.png" alt="<?= h($site['brand']) ?>" style="height:32px;width:auto;object-fit:contain;">
     </div>
     <nav class="sidebar-nav" aria-label="后台导航">
       <button type="button" class="nav-btn is-active" data-tab="site">站点与首屏</button>
@@ -113,7 +106,7 @@ $csrf      = csrf_token();
   <main class="main-area">
     <div class="topbar">
       <h1>网站内容管理后台</h1>
-      <span style="color:var(--muted);font-size:13px;">当前管理员：<strong><?= h($_SESSION['midas_admin_user']) ?></strong></span>
+      <span style="color:var(--muted);font-size:13px;">当前管理员：<strong><?= h($_SESSION['meishuo_admin_user']) ?></strong></span>
     </div>
 
     <!-- 1. Site & Hero -->
@@ -319,7 +312,7 @@ $csrf      = csrf_token();
       <form class="panel" id="pwdForm">
         <h2>修改管理员账号与密码</h2>
         <div class="grid-2">
-          <div class="field"><label>新用户名</label><input name="username" value="<?= h($_SESSION['midas_admin_user']) ?>" required></div>
+          <div class="field"><label>新用户名</label><input name="username" value="<?= h($_SESSION['meishuo_admin_user']) ?>" required></div>
           <div class="field"><label>新密码（至少 6 位）</label><input name="new_password" type="password" minlength="6" required></div>
         </div>
         <button type="submit" class="btn btn-primary">更新账号密码</button>
