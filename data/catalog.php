@@ -23,6 +23,7 @@ $PRODUCTS = [
         'summary'  => 'High-throughput primary crushing on heavy-duty crawler tracks for quarries and demolition recycling.',
         'capacity' => 'Up to 450 t/h',
         'icon'     => 'jaw',
+        'image'    => 'assets/images/jaw-crusher.jpg',
     ],
     [
         'id'       => 'mi-series',
@@ -32,6 +33,7 @@ $PRODUCTS = [
         'summary'  => 'Versatile HSI rotors engineered for limestone, asphalt, and reinforced concrete recycling.',
         'capacity' => 'Up to 400 t/h',
         'icon'     => 'impact',
+        'image'    => 'assets/images/jaw-crusher.jpg',
     ],
     [
         'id'       => 'mc-series',
@@ -41,6 +43,7 @@ $PRODUCTS = [
         'summary'  => 'Precision secondary and tertiary crushing for hard abrasive rock with automated CSS control.',
         'capacity' => 'Up to 380 t/h',
         'icon'     => 'cone',
+        'image'    => 'assets/images/modular-plant.jpg',
     ],
     [
         'id'       => 'vsi-series',
@@ -50,6 +53,7 @@ $PRODUCTS = [
         'summary'  => 'Superior cubical aggregate shaping and manufactured sand production on a mobile chassis.',
         'capacity' => 'Up to 280 t/h',
         'icon'     => 'vsi',
+        'image'    => 'assets/images/jaw-crusher.jpg',
     ],
     [
         'id'       => 'tx-series',
@@ -59,6 +63,7 @@ $PRODUCTS = [
         'summary'  => 'Integrated single-machine plant enabling crushing and sizing without intermediate rehandling.',
         'capacity' => 'Up to 350 t/h',
         'icon'     => 'complex',
+        'image'    => 'assets/images/hero-quarry.jpg',
     ],
     [
         'id'       => 'ms-series',
@@ -68,6 +73,7 @@ $PRODUCTS = [
         'summary'  => 'Multi-deck screening units built for high-volume separation of aggregates, ore, and soil.',
         'capacity' => 'Up to 600 t/h',
         'icon'     => 'screen',
+        'image'    => 'assets/images/screening-plant.jpg',
     ],
     [
         'id'       => 'cj-series',
@@ -77,6 +83,7 @@ $PRODUCTS = [
         'summary'  => 'Road-towable crushing stations combining rapid highway relocation with compact site setup.',
         'capacity' => 'Up to 320 t/h',
         'icon'     => 'wheel',
+        'image'    => 'assets/images/jaw-crusher.jpg',
     ],
     [
         'id'       => 'sj-series',
@@ -86,6 +93,7 @@ $PRODUCTS = [
         'summary'  => 'Skid-mounted jaw, impact, and cone stations designed for fast foundation-free assembly.',
         'capacity' => '150 to 500 t/h',
         'icon'     => 'modular',
+        'image'    => 'assets/images/modular-plant.jpg',
     ],
     [
         'id'       => 'ldt-series',
@@ -95,6 +103,7 @@ $PRODUCTS = [
         'summary'  => 'Closed-loop aggregate rinsing, fines recovery, and high-frequency dewatering screens.',
         'capacity' => 'Up to 250 t/h',
         'icon'     => 'washing',
+        'image'    => 'assets/images/modular-plant.jpg',
     ],
     [
         'id'       => 'dust-series',
@@ -104,6 +113,7 @@ $PRODUCTS = [
         'summary'  => 'Industrial pulse-jet filtration and spray suppression keeping quarry operations compliant.',
         'capacity' => 'Custom airflow',
         'icon'     => 'dust',
+        'image'    => 'assets/images/screening-plant.jpg',
     ],
     [
         'id'       => 'special-series',
@@ -113,6 +123,7 @@ $PRODUCTS = [
         'summary'  => 'Tracked stackers, trommels, magnetic separators, diesel generators, and operator control cabins.',
         'capacity' => 'Full plant range',
         'icon'     => 'conveyor',
+        'image'    => 'assets/images/screening-plant.jpg',
     ],
 ];
 

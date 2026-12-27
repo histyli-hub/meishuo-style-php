@@ -39,18 +39,20 @@ require __DIR__ . '/includes/header.php';
       <?php foreach ($PRODUCTS as $item): ?>
         <?php $hidden = ($selectedCat !== 'all' && $item['cat'] !== $selectedCat); ?>
         <article class="product-card" data-category="<?= e($item['cat']) ?>"<?= $hidden ? ' hidden' : '' ?>>
-          <div class="product-icon">
-            <?= render_equipment_icon($item['icon']) ?>
+          <div class="product-media">
+            <img src="<?= e($item['image']) ?>" alt="<?= e($item['series'] . ' ' . $item['title']) ?>" loading="lazy">
           </div>
-          <p class="product-meta"><?= e($item['series']) ?> &middot; <?= e($item['capacity']) ?></p>
-          <h2 class="product-title"><?= e($item['title']) ?></h2>
-          <p class="product-summary"><?= e($item['summary']) ?></p>
-          <button
-            type="button"
-            class="product-action"
-            data-open-modal="quote"
-            data-prefill="<?= e($item['series'] . ' - ' . $item['title']) ?>"
-          >Request specs &amp; quote &rarr;</button>
+          <div class="product-body">
+            <p class="product-meta"><?= e($item['series']) ?> &middot; <?= e($item['capacity']) ?></p>
+            <h2 class="product-title"><?= e($item['title']) ?></h2>
+            <p class="product-summary"><?= e($item['summary']) ?></p>
+            <button
+              type="button"
+              class="product-action"
+              data-open-modal="quote"
+              data-prefill="<?= e($item['series'] . ' - ' . $item['title']) ?>"
+            >Request specs &amp; quote &rarr;</button>
+          </div>
         </article>
       <?php endforeach; ?>
     </div>
