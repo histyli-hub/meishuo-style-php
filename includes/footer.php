@@ -14,7 +14,7 @@
       <?php endif; ?>
       <?php if (!empty($SITE['contact']['whatsapp'])): ?>
         <p class="footer-label">WhatsApp:</p>
-        <a class="footer-val" href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8615036874739') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a>
+        <a class="footer-val" href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8613838302606') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a>
       <?php endif; ?>
       <p class="footer-label">Email:</p>
       <a class="footer-val" href="mailto:<?= e($SITE['contact']['email']) ?>"><?= e($SITE['contact']['email']) ?></a>

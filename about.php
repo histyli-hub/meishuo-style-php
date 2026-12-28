@@ -62,7 +62,7 @@ require __DIR__ . '/includes/header.php';
         <?php endif; ?>
         <?php if (!empty($SITE['contact']['whatsapp'])): ?>
           <dt>WhatsApp</dt>
-          <dd><a href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8615036874739') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a></dd>
+          <dd><a href="https://wa.me/<?= e($SITE['contact']['whatsapp_hr'] ?? '8613838302606') ?>" target="_blank" rel="noopener"><?= e($SITE['contact']['whatsapp']) ?></a></dd>
         <?php endif; ?>
         <dt>Email</dt>
         <dd><a href="mailto:<?= e($SITE['contact']['email']) ?>"><?= e($SITE['contact']['email']) ?></a></dd>
